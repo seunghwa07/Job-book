@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f7ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121830" media="(prefers-color-scheme: dark)">
+
+<title>진로 책갈피</title>
+<meta name="claude:search" content="진로 분야를 여러 개 골라 보거나 하고 싶은 일을 문장으로 적으면 어울리는 책을 추천하는 진로 독서 앱. 분야, 분량, 난이도로 거르고 물어보기 창에서 원하는 책을 적으면 추천해 주고, 인기순, 조회순, 연도별로 정렬하며 책마다 표지 그림과 요약, 읽으면 좋은 점, 어울리는 진로 여러 개를 보여 준다. 말랑한 파스텔 블루에 크고 둥근 글씨, 책갈피 리본이 달린 카드가 있는 귀여운 디자인.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap">
+<style>
+:root{color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);-webkit-text-size-adjust:100%;--page:#f3f7ff;--surface:#fff;--soft:#e9f0ff;--ink:#1f2a4d;--sub:#62739b;--line:#dbe5ff;--bl:#5b8cff;--bd:#3a62e0;--fill:#4f7df5;--mk:#ffe48a;--shadow:rgba(58,98,224,.3);--t1:#e9f0ff;--t2:#dff4ff;--t3:#ece8ff;--t4:#dcf6ee;--sun:#fff0b8;--pill:0 8px 18px -8px var(--shadow),inset 0 0 0 2px var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#121830;--surface:#1c2445;--soft:#262f58;--ink:#eef2ff;--sub:#a5b2d9;--line:#303b6b;--bl:#7da0ff;--bd:#a9c1ff;--fill:#4a73ea;--mk:rgba(112,142,255,.66);--shadow:rgba(0,0,0,.5);--t1:#232d58;--t2:#1f3a52;--t3:#2f2c5a;--t4:#1f4140;--sun:#4a4020;}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#121830;--surface:#1c2445;--soft:#262f58;--ink:#eef2ff;--sub:#a5b2d9;--line:#303b6b;--bl:#7da0ff;--bd:#a9c1ff;--fill:#4a73ea;--mk:rgba(112,142,255,.66);--shadow:rgba(0,0,0,.5);--t1:#232d58;--t2:#1f3a52;--t3:#2f2c5a;--t4:#1f4140;--sun:#4a4020;}
+:root[data-theme="light"]{color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:20px/1.75 'Gowun Dodum','Jua',sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 6% 20%,var(--t1) 0 90px,transparent 91px),radial-gradient(circle at 98% 42%,var(--t2) 0 70px,transparent 71px),radial-gradient(circle at 92% 90%,var(--t3) 0 130px,transparent 131px),radial-gradient(circle at 2% 72%,var(--t4) 0 64px,transparent 65px)}
+main{max-width:680px;margin:0 auto;padding:0 18px 72px}
+button,select,input{font:inherit;color:inherit}
+button,select,input,h1,h2,h3,b,.tag,.btn,.chip,.note,label,.stat small{font-family:'Jua','Gowun Dodum',sans-serif}
+:focus-visible{outline:4px solid color-mix(in srgb,var(--bl) 55%,transparent);outline-offset:3px}
+button,.btn,.card,.chip{-webkit-tap-highlight-color:transparent}
+button:focus,button:focus-visible,.btn:focus,.btn:focus-visible{outline:none}
+button,.btn{cursor:pointer;transition:transform .3s cubic-bezier(.34,1.7,.5,1),box-shadow .2s,background-color .2s}
+@media (hover:hover){.card:hover{transform:translateY(-4px) rotate(-.3deg)}.chip:hover,.btn:hover,.back:hover{transform:translateY(-2px)}}
+button:active:not(:disabled),.btn:active,.pr{transform:translateY(3px) scale(.93,.9)!important;filter:brightness(.94);box-shadow:0 2px 6px -3px var(--shadow)!important;transition:transform .07s,box-shadow .07s,filter .07s}
+.hero{position:relative;overflow:hidden;margin:calc(-1*env(safe-area-inset-top,0px)) -18px 0;padding:calc(54px + env(safe-area-inset-top,0px)) 26px 58px;color:#fff;background:radial-gradient(circle at 82% 12%,rgba(255,255,255,.3) 0 64px,transparent 65px),linear-gradient(155deg,#80b2ff,#5b7cf5 58%,#7a6cf0);border-radius:0 0 50% 50%/0 0 48px 48px}
+.hero::before,.hero::after{content:"";position:absolute;background:rgba(255,255,255,.18);border-radius:58% 42% 55% 45%/50% 55% 45% 50%}
+.hero::before{width:170px;height:160px;right:-46px;top:-46px}.hero::after{width:110px;height:100px;left:-34px;bottom:-30px}
+.hero>*{position:relative}
+.bm{position:absolute;left:.05em;top:-240px;width:.8em;height:calc(100% + 240px - .08em);filter:drop-shadow(0 8px 6px rgba(30,40,130,.32));transform-origin:50% 0;animation:bmDrop 1s cubic-bezier(.3,1.4,.5,1) .2s both}
+.bm i{position:relative;display:block;width:100%;height:100%;background:linear-gradient(180deg,#ffc1d6,#ff8fb3);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - .36em),0 100%)}
+.bm i::before{content:"";position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(90deg,rgba(255,255,255,.35),rgba(255,255,255,0) 35%,rgba(255,255,255,0) 70%,rgba(160,40,100,.14))}
+@keyframes bmDrop{0%{transform:translateY(-105%)}55%{transform:translateY(4%)}75%{transform:translateY(-1.5%)}100%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.bm{animation:none}}
+.hero h1{margin:0;padding-left:1.15em;font-size:62px;font-weight:400;line-height:1.15;letter-spacing:-.5px;text-shadow:0 4px 0 rgba(40,50,170,.25),0 10px 22px rgba(30,40,130,.3)}.hero p{margin:10px 0 0;font-size:21px}
+.search{display:flex;gap:10px;margin:26px 0 0}
+.search input{flex:1;min-width:0;height:60px;border:0;border-radius:999px;padding:0 26px;background:var(--surface);color:var(--ink);font-size:20px;box-shadow:0 12px 24px -12px var(--shadow)}
+.search input::placeholder{color:var(--sub);opacity:.85;font-size:17px}
+.search input:focus{outline:none;box-shadow:0 12px 24px -12px var(--shadow),0 0 0 5px color-mix(in srgb,var(--bl) 50%,transparent)}
+.search button{flex:none;height:60px;border:0;border-radius:999px;background:var(--fill);color:#fff;padding:0 30px;font-size:21px;box-shadow:0 12px 22px -10px var(--shadow)}
+.hero .search button{background:#fff;color:#3a62e0}
+h2{font-size:28px;font-weight:400;line-height:1.4;margin:36px 0 14px}
+.btn{display:inline-block;white-space:nowrap;border:0;background:var(--surface);color:var(--bd);border-radius:999px;padding:14px 28px;font-size:20px;line-height:1.5;box-shadow:var(--pill)}
+.btn.fill{background:var(--fill);color:#fff;box-shadow:0 12px 22px -10px var(--shadow)}
+.acts{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.act{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:0;border-radius:30px;padding:14px 14px 16px;min-width:0;color:var(--ink);background:var(--surface);box-shadow:0 18px 30px -18px var(--shadow),inset 0 3px 0 color-mix(in srgb,var(--surface) 75%,transparent)}
+.act .ai{flex:none;width:54px;height:54px;border-radius:20px;display:grid;place-items:center;font-size:30px;line-height:1;background:color-mix(in srgb,var(--surface) 65%,transparent)}
+.act .at{display:flex;flex-direction:column;gap:2px;min-width:0}
+.act b{font-size:20px;font-weight:400;line-height:1.25;white-space:nowrap}
+.act small{font-family:'Gowun Dodum',sans-serif;font-size:14px;word-break:keep-all;line-height:1.4;color:var(--sub)}
+.act.main{background:linear-gradient(145deg,#6e9bff,#7a6cf0);color:#fff;box-shadow:0 22px 34px -16px rgba(80,90,240,.7),inset 0 3px 0 rgba(255,255,255,.3)}
+.act.main small{color:rgba(255,255,255,.88)}
+.act.main .ai{background:rgba(255,255,255,.25)}
+.act.ask{background:var(--t3)}
+.act.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;padding:14px 20px 14px 16px}
+.act.wide .ai{background:var(--t1)}
+.act.wide i{margin-left:auto;font-style:normal;font-size:32px;line-height:1;color:var(--sub)}
+.hsec{margin:28px 6px 12px;font-size:22px;font-weight:400}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:0}
+.duoitem{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;border:0;color:var(--ink);border-radius:38px;padding:14px 12px 20px;background:linear-gradient(165deg,color-mix(in srgb,var(--surface) 55%,var(--t1)),var(--t1));box-shadow:0 20px 32px -18px var(--shadow),inset 0 3px 0 color-mix(in srgb,var(--surface) 75%,transparent),inset 0 -8px 14px -8px color-mix(in srgb,var(--surface) 60%,transparent)}
+.duoitem:nth-child(2){background:linear-gradient(165deg,color-mix(in srgb,var(--surface) 55%,var(--t3)),var(--t3))}
+.duoitem::before{content:"";position:absolute;width:120px;height:104px;right:-38px;top:-34px;background:color-mix(in srgb,var(--surface) 55%,transparent);border-radius:58% 42% 55% 45%/50% 55% 45% 50%}
+.duoitem::after{content:"";position:absolute;width:70px;height:62px;left:-24px;bottom:-22px;background:color-mix(in srgb,var(--surface) 40%,transparent);border-radius:45% 55% 50% 50%/55% 45% 55% 45%}
+.duoitem>*{position:relative;z-index:1}
+.duolab{align-self:center;margin-bottom:12px;padding:6px 18px;border-radius:999px;background:var(--surface);color:var(--bd);box-shadow:0 8px 14px -8px var(--shadow);font-family:'Jua','Gowun Dodum',sans-serif;font-size:16px}
+.duoitem .cov{width:88px;margin-bottom:12px;transform:rotate(-3deg);transition:transform .45s cubic-bezier(.34,1.7,.5,1)}
+.duoitem:nth-child(2) .cov{transform:rotate(3deg)}
+@media (hover:hover){.duoitem:hover{transform:translateY(-4px)}.duoitem:hover .cov{transform:rotate(0) scale(1.07)}}
+.duoitem b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:18px;font-weight:400;line-height:1.3;min-height:2.6em}
+.duoitem small{display:block;margin-top:2px;max-width:100%;font-family:'Gowun Dodum',sans-serif;font-size:14px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -18px;padding:6px 18px 16px;-webkit-overflow-scrolling:touch}
+.mini{flex:none;width:132px;scroll-snap-align:start;border:0;background:var(--surface);color:var(--ink);border-radius:26px;padding:12px 12px 14px;text-align:left;box-shadow:0 12px 24px -16px var(--shadow)}
+.mini .cov{width:100%;margin-bottom:8px}
+.mini b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:17px;font-weight:400;line-height:1.3}
+.mini small{display:block;margin-top:2px;font-family:'Gowun Dodum',sans-serif;font-size:14px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.htile{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:var(--surface);color:var(--ink);border-radius:26px;padding:12px 14px;box-shadow:0 12px 24px -16px var(--shadow)}
+.htile span{flex:none;width:44px;height:44px;border-radius:16px;background:var(--t1);display:grid;place-items:center;font-size:26px;line-height:1}
+.htile:nth-child(4n+2) span{background:var(--t2)}.htile:nth-child(4n+3) span{background:var(--t3)}.htile:nth-child(4n) span{background:var(--t4)}
+.htile b{display:block;font-size:18px;font-weight:400;line-height:1.25}
+.htile small{display:block;font-family:'Gowun Dodum',sans-serif;font-size:14px;color:var(--sub)}
+@media (min-width:700px){.hgrid{grid-template-columns:repeat(4,1fr)}}
+.cta{display:flex;flex-direction:column;gap:14px;margin:30px 0 0}
+.cta .btn{font-size:23px;padding:20px 24px;text-align:center}
+.cta .btn.fill{background:linear-gradient(135deg,#6e9bff,#7a6cf0);box-shadow:0 18px 30px -14px rgba(80,90,240,.7)}
+.top{display:flex;align-items:center;gap:10px;padding:22px 56px 6px 0;flex-wrap:nowrap}.top b{font-size:22px;font-weight:400;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.back{flex:none;white-space:nowrap;border:0;background:var(--surface);color:var(--bd);border-radius:999px;padding:10px 16px;font-size:17px;box-shadow:var(--pill)}
+.scroll{display:flex;gap:12px;overflow-x:auto;padding:16px 18px 18px;margin:0 -18px}
+.chip{flex:none;border:0;background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 20px;font-size:19px;white-space:nowrap;box-shadow:var(--pill)}
+.chip[aria-pressed=true]{background:var(--fill);color:#fff;box-shadow:0 10px 18px -8px var(--shadow)}
+.filters{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 14px;padding:18px 20px;background:var(--surface);border-radius:30px;box-shadow:0 14px 28px -18px var(--shadow)}
+.filters label{display:flex;align-items:center;gap:10px;font-size:19px}
+.filters select{border:0;border-radius:999px;padding:8px 18px;background:var(--soft);color:var(--ink);font-size:19px}
+.sorts{display:flex;flex-wrap:nowrap;gap:6px;align-items:center}.sorts .note{flex:none;white-space:nowrap;margin:0 2px 0 0}.sorts .chip{flex:1 1 0;min-width:0;padding:9px 2px;font-size:17px;text-align:center}
+.note{font-size:17px;line-height:1.6;color:var(--sub);margin:8px 0}
+.card{position:relative;display:block;width:100%;text-align:left;background:var(--surface);color:var(--ink);border:0;border-radius:34px;padding:26px 22px 22px;margin:22px 0;box-shadow:0 16px 30px -16px var(--shadow)}
+.card::before{content:"";position:absolute;top:-6px;right:28px;width:26px;height:54px;background:var(--rib,#ff8fa8);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
+.card:nth-of-type(4n+1){--rib:#ff8fa8}.card:nth-of-type(4n+2){--rib:#ffc552}.card:nth-of-type(4n+3){--rib:#6fd3b5}.card:nth-of-type(4n){--rib:#8da2ff}
+.card h3{margin:0;padding-right:36px;font-size:26px;font-weight:400;line-height:1.4}.card p{margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.tag{font-size:16px;line-height:1.5;background:var(--soft);color:var(--bd);border-radius:999px;padding:3px 14px}
+.sum{color:var(--ink);font-size:19px;line-height:1.75;margin-top:12px!important}
+mark{background:linear-gradient(transparent 52%,var(--mk) 52%);border-radius:6px;padding:0 3px;color:inherit}
+.pager{display:flex;flex-direction:column;align-items:center;gap:12px;margin:28px 0}
+.pnums,.pnav{display:flex;justify-content:center;gap:10px}
+.pnav button{min-width:110px}
+.pager button{min-width:52px;height:52px;border:0;background:var(--surface);color:var(--ink);border-radius:999px;padding:0 18px;font-size:19px;box-shadow:var(--pill)}
+.pager button[aria-current=page]{background:var(--fill);color:#fff;box-shadow:0 10px 18px -8px var(--shadow)}
+.pager button:disabled{opacity:.4;cursor:default}
+.box{background:var(--surface);border-radius:32px;padding:22px;margin:18px 0;box-shadow:0 14px 28px -18px var(--shadow)}
+.box h3{margin:0 0 8px;font-size:23px;font-weight:400;color:var(--bd)}
+main>h1{font-size:38px!important;line-height:1.35;margin-top:10px!important}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stat{background:var(--surface);border-radius:28px;padding:14px 6px;text-align:center;box-shadow:0 14px 26px -18px var(--shadow)}
+.stat small{display:block;color:var(--sub);font-size:16px;line-height:1.4}
+.stat b{display:block;font-size:26px;font-weight:400;color:var(--bd);line-height:1.4}.stat b.stars{color:#f5a524;letter-spacing:2px}
+.stat em{display:block;font-style:normal;font-size:14.5px;color:var(--sub);line-height:1.35}
+.decide{display:block;width:100%;font-size:31px;padding:22px;margin:30px 0 14px;border-radius:999px;border:0;background:linear-gradient(135deg,#6e9bff,#7a6cf0);color:#fff;box-shadow:0 20px 34px -14px rgba(80,90,240,.7)}
+footer{margin-top:44px;font-size:16.5px;color:var(--sub);text-align:center}footer a,.link{color:var(--bd)}
+.hamb{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:14px;z-index:60;width:56px;height:56px;border-radius:50%;border:0;background:var(--surface);box-shadow:var(--pill);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:0}
+.hamb i{display:block;width:24px;height:4px;border-radius:4px;background:var(--bl)}
+.navlist{display:grid;gap:12px}
+.navitem{display:grid;grid-template-columns:64px 1fr;column-gap:14px;align-items:center;text-align:left;border:0;background:var(--t1);color:var(--ink);border-radius:30px;padding:14px 16px}
+.navitem:nth-child(2){background:var(--t3)}
+.navitem span{grid-row:1/3;width:64px;height:64px;border-radius:22px;background:rgba(255,255,255,.65);display:grid;place-items:center;font-size:36px;line-height:1}
+.navitem b{font-size:25px;font-weight:400;align-self:end;line-height:1.3}
+.navitem small{font-family:'Gowun Dodum',sans-serif;font-size:16px;color:var(--sub);align-self:start;line-height:1.4}
+.askta{display:block;width:100%;box-sizing:border-box;min-height:100px;resize:none;border:0;border-radius:26px;padding:16px 20px;background:var(--soft);color:var(--ink);font-family:'Gowun Dodum',sans-serif;font-size:19px;line-height:1.6}
+.askta::placeholder{color:var(--sub);opacity:.85}
+.askta:focus{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--bl) 50%,transparent)}
+.askgo{display:block;width:100%;margin-top:12px;border:0;border-radius:999px;padding:16px;font-size:22px;color:#fff;background:linear-gradient(135deg,#6e9bff,#7a6cf0);box-shadow:0 14px 24px -12px rgba(80,90,240,.7)}
+.asknote{margin:8px 4px 0}
+.askdiv{display:flex;align-items:center;gap:10px;margin:24px 0 12px;color:var(--sub);font-size:17px}
+.askdiv::before,.askdiv::after{content:'';flex:1;height:2px;border-radius:2px;background:var(--line)}
+.askex{display:grid;gap:10px}
+.askex button{display:flex;align-items:center;gap:12px;text-align:left;border:0;background:var(--soft);color:var(--ink);border-radius:22px;padding:12px 16px;font-size:18px;line-height:1.4}
+.askex button span{flex:none;font-size:26px;line-height:1}
+.askpop .askquote,.pophead .askquote{font-size:17px;color:var(--sub)}
+.askbar{display:flex;flex-direction:column-reverse;gap:10px;margin-top:18px}
+.askbar button{flex:none;width:100%;white-space:nowrap;text-align:center}
+.askcard{display:block;width:100%;text-align:left;border:0;background:var(--t1);color:var(--ink);border-radius:28px;padding:16px 18px;margin-top:12px}
+.askcard b{display:block;font-size:22px;font-weight:400;line-height:1.35}
+.askcard small{display:block;font-family:'Gowun Dodum',sans-serif;color:var(--sub);font-size:15.5px;margin-top:2px}
+.askcard .why{display:block;margin-top:8px;font-size:16.5px;color:var(--bd)}
+.askcard p{margin:8px 0 0;font-size:17px;line-height:1.65;font-family:'Gowun Dodum',sans-serif}
+.askmore{display:block;width:100%;margin-top:14px;border:0;border-radius:999px;padding:14px;font-size:19px;color:var(--bd);background:var(--soft)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(40,60,160,.34);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px}
+.pop{position:relative;width:min(470px,100%);max-height:88vh;overflow:auto;background:var(--surface);border-radius:44px;padding:28px 20px 24px;box-shadow:0 30px 60px -20px rgba(30,40,130,.55);animation:popin .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes popin{from{transform:scale(.85) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.pophead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:16px}
+.pophead b{display:block;font-size:29px;font-weight:400;line-height:1.35}.pophead p{margin:4px 0 0;font-size:17px;line-height:1.5;color:var(--sub)}
+.pophead button{flex:none;border:0;background:var(--soft);color:var(--bd);border-radius:50%;width:48px;height:48px;font-size:20px}
+.poplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.popitem{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;border:0;background:var(--t1);color:var(--ink);border-radius:30px;padding:16px 8px 14px}
+.popitem:nth-child(4n+3){background:var(--t2)}.popitem:nth-child(4n+4){background:var(--t3)}.popitem:nth-child(4n+1){background:var(--t4)}
+.popitem:first-child{grid-column:1/-1;flex-direction:row;justify-content:center;gap:12px;background:var(--sun)}
+.popitem span{font-size:40px;line-height:1.2}.popitem b{font-size:21px;font-weight:400}.popitem small{font-family:'Gowun Dodum',sans-serif;font-size:15.5px;color:var(--sub)}
+.popitem[aria-pressed=true]{background:var(--fill);color:#fff;box-shadow:0 12px 20px -10px var(--shadow)}.popitem[aria-pressed=true] small{color:#e6f0ff}
+.rcv{position:fixed;inset:0;z-index:70;background:radial-gradient(circle at 14% 16%,rgba(255,255,255,.28) 0,transparent 30%),radial-gradient(circle at 90% 76%,rgba(186,230,253,.38) 0,transparent 34%),linear-gradient(165deg,#3b82c9 0%,#58aaea 52%,#4a93d8 100%);overflow:auto;padding:22px 16px 40px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.rcv::before,.rcv::after{content:"";position:fixed;border-radius:50%;pointer-events:none}
+.rcv::before{width:260px;height:260px;right:-90px;top:-80px;background:rgba(255,255,255,.22);animation:blob 9s ease-in-out infinite alternate}
+.rcv::after{width:200px;height:200px;left:-70px;bottom:-60px;background:rgba(224,242,254,.3);animation:blob 11s ease-in-out infinite alternate-reverse}
+.rcv>*{position:relative;z-index:1}
+.rhead{font-family:'Jua',sans-serif;font-size:28px;color:#fff;text-shadow:0 3px 0 rgba(20,70,140,.35);text-align:center;margin-top:8px}
+.sheet{position:relative;animation:thud .4s ease-out 2.78s backwards;width:min(370px,100%);filter:drop-shadow(0 10px 0 rgba(20,70,140,.3)) drop-shadow(0 20px 26px rgba(20,60,120,.35));margin-bottom:14px}
+.paper{position:relative;background:#fffdf7;color:var(--ink);font:16px/1.7 'Gowun Dodum','Jua',sans-serif;padding:28px 22px 24px;border-radius:32px 32px 0 0;animation:feed 2.2s cubic-bezier(.3,.55,.35,1) both}
+.paper::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;background:radial-gradient(circle at 8px 0,#fffdf7 8px,transparent 8.5px) 0 0/16px 12px}
+@keyframes print{from{clip-path:inset(0 0 100% 0 round 32px 32px 0 0)}to{clip-path:inset(0 0 -14px 0 round 32px 32px 0 0)}}
+.paper hr{border:0;border-top:3px dotted #bfd6fb;margin:14px 0}
+.rt{text-align:center;font-family:'Jua',sans-serif;font-size:30px;color:var(--bd);line-height:1.3}.rs{text-align:center;font-size:14px;color:var(--sub)}
+.kv{display:flex;gap:10px;margin:4px 0;align-items:baseline}.kv span{flex:none;width:78px;color:var(--sub);font-size:15px}.kv b{font-family:'Jua',sans-serif;font-weight:400;font-size:18px;flex:1;overflow-wrap:anywhere}
+.paper p{margin:4px 0}.paper .rc{text-align:center;font-family:'Jua',sans-serif;font-size:18px;color:var(--bd)}
+.bars{display:flex;justify-content:center;gap:2px;height:50px;margin-top:16px}.bars i{display:block;background:#1e3a8a;height:100%;border-radius:2px}
+.rcv .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.rmsg{color:#fff;font-size:16px;min-height:24px;margin:0;text-align:center}
+.slot{position:absolute;z-index:3;left:-18px;right:-18px;top:-15px;height:28px;border-radius:999px;background:linear-gradient(#2a4a9c,#1e3a8a);box-shadow:0 5px 0 #162c6b,inset 0 4px 6px rgba(0,0,0,.55)}
+.feed{overflow:hidden;padding-bottom:16px;margin-bottom:-16px}
+.paper::before{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,rgba(110,135,185,.16));pointer-events:none}
+@keyframes feed{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+.stamp{position:relative;width:132px;height:132px;margin:20px auto 16px;border:6px double #2563eb;border-radius:50%;color:#1d4ed8;font-family:'Jua',sans-serif;font-size:36px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-9deg);background:rgba(59,130,246,.07);text-shadow:0 0 1px rgba(29,78,216,.5);animation:stampin .55s 2.5s backwards,inkburst .7s ease-out 2.78s backwards}
+.stamp::before{content:"";position:absolute;inset:8px;border:2px solid #2563eb;border-radius:50%;opacity:.8}
+.stamp::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:5px solid #3b82f6;opacity:0;animation:ring .8s ease-out 2.8s backwards}
+@keyframes stampin{0%{transform:rotate(-9deg) scale(4.6);opacity:0;animation-timing-function:cubic-bezier(.7,0,1,.5)}10%{opacity:1}52%{transform:rotate(-9deg) scale(.8,.76);opacity:1;animation-timing-function:ease-out}74%{transform:rotate(-9deg) scale(1.1,1.06)}100%{transform:rotate(-9deg) scale(1);opacity:1}}
+@keyframes inkburst{0%{box-shadow:0 0 0 0 rgba(59,130,246,.55)}100%{box-shadow:0 0 0 50px rgba(59,130,246,0)}}
+@keyframes ring{0%{transform:scale(1);opacity:0}10%{opacity:.75}100%{transform:scale(2.3);opacity:0}}
+@keyframes thud{0%,100%{transform:none}20%{transform:translateY(11px)}45%{transform:translateY(-4px)}70%{transform:translateY(2px)}}
+@keyframes blob{from{transform:translate(0,0) scale(1)}to{transform:translate(-16px,20px) scale(1.14)}}
+
+.paper{--ink:#1b2a4a;--sub:#6479a0;--bd:#2563eb}
+.rcv .btn:not(.fill){background:#fff;color:#2563eb}.rcv .btn.fill{background:#1e3a8a;color:#fff}
+.fx{position:fixed;z-index:100;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;pointer-events:none;animation:fx .6s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes fx{from{transform:translate(0,0) scale(1) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.2) rotate(120deg);opacity:0}}
+.cov{flex:none}.cov svg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(40,60,160,.28))}
+.card{display:flow-root}.card .cov{float:left;width:84px;margin:0 16px 6px 0}
+.dhero{display:flex;gap:18px;align-items:center;margin:10px 0 14px}.dhero .cov{width:118px}.dhero>div:last-child{min-width:0}.dhero h1{margin:0;font-size:30px;font-weight:400;line-height:1.3}.dhero .note{margin:4px 0}
+.gain{list-style:none;margin:0;padding:0;display:grid;gap:12px}.gain li{display:flex;gap:14px;align-items:center;font-size:19px;line-height:1.55}
+.gi{flex:none;width:48px;height:48px;border-radius:18px;background:var(--t1);display:grid;place-items:center;font-size:27px}.gain li:nth-child(2) .gi{background:var(--t2)}.gain li:nth-child(3) .gi{background:var(--sun)}
+.decide{position:sticky;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5}
+.filters{display:grid;gap:18px;padding:20px}
+.fgrp{display:grid;gap:8px}
+.flab{font-family:'Jua','Gowun Dodum',sans-serif;font-size:19px;color:var(--sub);padding-left:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--soft);border-radius:30px}
+.opt{flex:1 1 auto;min-height:48px;border:0;background:transparent;color:var(--ink);border-radius:999px;padding:10px 10px;font-size:18px;line-height:1.3;white-space:nowrap}
+.opt[aria-pressed=true]{background:var(--fill);color:#fff;box-shadow:0 10px 16px -8px var(--shadow)}
+@media (min-width:760px){.filters{grid-template-columns:1fr 1fr}}
+.filters{grid-template-columns:1fr 1fr;gap:12px;padding:14px}
+.fbtn{display:flex;align-items:center;gap:8px;width:100%;min-height:64px;border:0;background:var(--soft);color:var(--ink);border-radius:26px;padding:10px 14px 10px 18px;text-align:left}
+.ft{flex:1;min-width:0;display:grid;line-height:1.25}.ft small{font-family:'Jua','Gowun Dodum',sans-serif;font-size:15px;color:var(--sub)}.ft b{font-size:20px;font-weight:400;white-space:nowrap}
+.car{flex:none;color:var(--bd);font-size:20px}
+.poplist.p3{grid-template-columns:repeat(3,1fr)}
+.poplist.col{grid-template-columns:1fr}
+.poplist.col .popitem{display:grid;grid-template-columns:56px 1fr 30px;column-gap:14px;row-gap:0;align-items:center;justify-content:stretch;text-align:left;min-height:78px;padding:11px 16px 11px 12px}
+.poplist.col .popitem span{grid-row:1/3;width:56px;height:56px;border-radius:20px;background:rgba(255,255,255,.65);display:grid;place-items:center;font-size:34px;line-height:1}
+.poplist.col .popitem b{grid-column:2;grid-row:1;align-self:end;font-size:22px;line-height:1.3}
+.poplist.col .popitem small{grid-column:2;grid-row:2;align-self:start;font-size:16px;line-height:1.3}
+.poplist.col .popitem::after{content:'';grid-column:3;grid-row:1/3;width:28px;height:28px;border-radius:50%;border:3px solid rgba(100,120,170,.3);display:grid;place-items:center;font-size:17px;line-height:1}
+.poplist.col .popitem[aria-pressed=true] span{background:rgba(255,255,255,.22)}
+.poplist.col .popitem[aria-pressed=true]::after{content:'✓';background:#fff;border-color:#fff;color:var(--fill)}
+.pf{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.pf .pophead{padding:26px 20px 0;margin-bottom:14px}
+.pf .poplist{flex:1;min-height:0;overflow:auto;padding:6px 20px 12px}
+.pf .popitem{position:relative}
+.pf .popitem[aria-pressed=true]::after{content:'✓';position:absolute;top:8px;right:10px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--fill);display:grid;place-items:center;font-size:16px;line-height:1}
+.popbar{display:flex;gap:10px;padding:14px 20px 20px;background:var(--surface);box-shadow:0 -14px 18px -14px var(--shadow)}
+.popgo{flex:1;border:0;border-radius:999px;padding:16px;font-size:22px;color:#fff;background:linear-gradient(135deg,#6e9bff,#7a6cf0);box-shadow:0 14px 24px -12px rgba(80,90,240,.7)}
+.popreset{flex:none;border:0;border-radius:999px;padding:16px 20px;font-size:19px;color:var(--bd);background:var(--soft)}
+.pop .popitem[aria-pressed=true]{background:var(--t1);color:var(--ink);box-shadow:inset 0 0 0 3px var(--bl),0 12px 18px -10px var(--shadow);transform:scale(1.03)}
+.pop .popitem:nth-child(4n+3)[aria-pressed=true]{background:var(--t2)}
+.pop .popitem:nth-child(4n+4)[aria-pressed=true]{background:var(--t3)}
+.pop .popitem:nth-child(4n+1)[aria-pressed=true]{background:var(--t4)}
+.pop .popitem:first-child[aria-pressed=true]{background:var(--sun)}
+.pop .popitem[aria-pressed=true] small{color:var(--sub)}
+.pf .popitem[aria-pressed=true]::after,.pop .poplist.col .popitem[aria-pressed=true]::after{background:var(--fill);border-color:var(--fill);color:#fff}
+.pop .poplist.col .popitem[aria-pressed=true] span{background:rgba(255,255,255,.65)}
+.tag.on{background:var(--fill);color:#fff}.tag.link{background:var(--sun);color:var(--ink)}
+.fhead{margin:26px 0 14px;padding:18px 18px 14px;background:var(--surface);border-radius:30px;box-shadow:0 14px 28px -18px var(--shadow)}
+.fcount{display:flex;align-items:center;justify-content:space-between;gap:10px}.fcount b{font-size:22px;font-weight:400}
+.fnum{background:var(--soft);color:var(--bd);border-radius:999px;padding:3px 16px;font-family:'Jua',sans-serif;font-size:19px}
+.fsel{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.fpill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:9px 12px 9px 16px;font-size:19px;color:var(--ink)}
+.fpill i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.75);color:#555;font-size:12px}
+.fedit{margin-top:8px;border:0;background:transparent;color:var(--bd);font-size:18px;padding:8px 4px}
+.pop{max-height:88dvh}
+@media (min-width:760px){
+main{max-width:760px;padding-left:28px;padding-right:28px}
+main[data-view=list]{max-width:980px;display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+main[data-view=list]>*{grid-column:1/-1}
+main[data-view=list]>.card{grid-column:auto;margin:14px 0}
+.hero{margin:28px 0 0;padding:64px 48px 60px;border-radius:52px}
+.hero h1{font-size:76px}.hero p{font-size:24px}
+.search input,.search button{height:66px}.search input{font-size:21px;padding:0 30px}
+.cta{flex-direction:row}.cta .btn{flex:1}
+.scroll{flex-wrap:wrap;margin:0;padding:16px 4px 18px;overflow:visible}
+.pop{width:min(640px,100%)}.poplist{grid-template-columns:repeat(3,1fr)}
+.card h3{font-size:27px}
+}
+@media (min-width:1100px){main[data-view=list]{max-width:1140px}.sum{font-size:20px}}
+@media (max-width:380px){.search button{padding:0 20px}.hero{padding-left:20px;padding-right:20px}.hero h1{font-size:46px}.chip{font-size:18px}}
+@media (max-width:420px){.hero h1{font-size:54px}.stat b{font-size:22px}.card h3{font-size:24px}}
+
+/* 통일된 컨트롤 모양: 같은 둥근 사각형(16px), 테두리 링 없음 */
+:root{--rc:16px}
+.back,.chip,.hamb,.fbtn,.fnum,.search input,.search button,.pager button{border-radius:var(--rc)}
+.back,.chip,.hamb,.pager button{box-shadow:none}
+.hamb{width:42px;height:42px;gap:5px;right:12px;top:calc(12px + env(safe-area-inset-top,0px))}.hamb i{width:18px;height:3px}
+.search input,.search button{height:52px}.search input{padding:0 20px;box-shadow:none}.search button{padding:0 24px;font-size:20px;box-shadow:none}
+.top .back{padding:0 16px;height:44px}
+.filters{background:none;box-shadow:none;border-radius:0;padding:0;margin:14px 0;gap:10px}
+.fbtn{min-height:60px;background:var(--surface);padding:8px 14px}
+.sorts{gap:8px}.sorts .chip{padding:0 2px;height:44px;font-size:17px}
+.fhead{border-radius:24px}.fnum{padding:3px 14px}
+.card,.box{border-radius:24px}
+.chip[aria-pressed=true]{box-shadow:none}
+
+/* 진로 고르기 시트 */
+.ov:has(.pf){align-items:flex-end;padding:0}
+.pf{width:min(560px,100%);max-height:88dvh;border-radius:28px 28px 0 0;padding:0;animation:sheetup .35s cubic-bezier(.2,.9,.3,1)}
+@keyframes sheetup{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.pf::before{content:"";position:absolute;top:8px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:5px;background:var(--line);z-index:2}
+.pf .pophead{padding:26px 18px 0;margin-bottom:12px;align-items:center}
+.pf .pophead b{font-size:24px;line-height:1.3}
+.pf .pophead p{font-size:15.5px;margin-top:2px}
+.pophead button{width:40px;height:40px;border-radius:14px;font-size:18px}
+.pf .poplist{grid-template-columns:1fr 1fr;gap:10px;padding:4px 18px 16px}
+.pf .popitem{position:relative;display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto;align-content:center;column-gap:10px;row-gap:0;text-align:left;justify-items:start;min-height:62px;padding:10px 12px;border-radius:16px;background:var(--soft)!important;color:var(--ink);box-shadow:inset 0 0 0 2px transparent;transform:none!important;transition:background-color .15s,box-shadow .15s}
+.pf .popitem span{grid-row:1/3;width:38px;height:38px;border-radius:12px;background:var(--surface);display:grid;place-items:center;font-size:22px;line-height:1}
+.pf .popitem b{align-self:end;font-size:16px;line-height:1.25;word-break:keep-all}
+.pf .popitem small{align-self:start;font-size:13.5px;line-height:1.3;color:var(--sub)}
+.pf .popitem:first-child{grid-column:1/-1;justify-content:start}
+.pf .popitem[aria-pressed=true]{background:color-mix(in srgb,var(--fill) 20%,var(--surface))!important;color:var(--ink);box-shadow:inset 0 0 0 2px var(--fill)}
+.pf .popitem[aria-pressed=true] small{color:var(--sub)}
+.pf .popitem[aria-pressed=true] span{background:color-mix(in srgb,var(--fill) 25%,var(--surface))}
+.pf .popitem[aria-pressed=true]::after{content:'✓';position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:50%;background:var(--fill);border:0;color:#fff;display:grid;place-items:center;font-size:12px;line-height:1}
+.pf .popbar{padding:12px 18px calc(14px + env(safe-area-inset-bottom,0px));gap:10px}
+.pf .popgo{height:52px;padding:0;border-radius:16px;font-size:20px}
+.pf .popreset{height:52px;padding:0 18px;border-radius:16px;font-size:17px}
+
+/* 진로 버튼: 눌리는 느낌 */
+.pf .poplist{gap:12px;padding:6px 18px 18px}
+.pf .popitem{min-height:66px;padding:10px 12px;border-radius:18px;cursor:pointer;
+background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 70%,#fff),var(--soft))!important;
+box-shadow:0 4px 0 color-mix(in srgb,var(--line) 85%,#000),0 8px 14px -8px var(--shadow),inset 0 0 0 1.5px var(--line);
+transition:transform .12s,box-shadow .12s,background .15s}
+.pf .popitem:active{transform:translateY(3px)!important;box-shadow:0 1px 0 color-mix(in srgb,var(--line) 85%,#000),inset 0 0 0 1.5px var(--line)}
+.pf .popitem span{background:var(--surface);box-shadow:0 2px 6px -2px var(--shadow)}
+.pf .popitem b{font-size:17px}
+.pf .popitem[aria-pressed=true]{background:linear-gradient(180deg,#6e9bff,#4a73ea)!important;color:#fff;
+box-shadow:0 4px 0 #2f4fb8,0 10px 16px -8px rgba(60,90,230,.7),inset 0 1.5px 0 rgba(255,255,255,.35)}
+.pf .popitem[aria-pressed=true]:active{box-shadow:0 1px 0 #2f4fb8,inset 0 1.5px 0 rgba(255,255,255,.35)}
+.pf .popitem[aria-pressed=true] b{color:#fff}
+.pf .popitem[aria-pressed=true] small{color:rgba(255,255,255,.85)}
+.pf .popitem[aria-pressed=true] span{background:rgba(255,255,255,.28);box-shadow:none}
+.pf .popitem[aria-pressed=true]::after{background:#fff;color:#4a73ea}
+.pf .popgo{box-shadow:0 4px 0 #2f4fb8,0 10px 16px -8px rgba(60,90,230,.7)}
+.pf .popgo:active{transform:translateY(3px);box-shadow:0 1px 0 #2f4fb8}
+.pf .popreset{box-shadow:0 4px 0 color-mix(in srgb,var(--line) 85%,#000);}
+.pf .popreset:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--line) 85%,#000)}
+
+/* 진로 버튼 색: 분야마다 다른 파스텔 */
+.pf .popitem:nth-child(1){--h:45}.pf .popitem:nth-child(2){--h:350}.pf .popitem:nth-child(3){--h:215}.pf .popitem:nth-child(4){--h:28}.pf .popitem:nth-child(5){--h:155}.pf .popitem:nth-child(6){--h:45}.pf .popitem:nth-child(7){--h:280}.pf .popitem:nth-child(8){--h:245}.pf .popitem:nth-child(9){--h:130}.pf .popitem:nth-child(10){--h:190}.pf .popitem:nth-child(11){--h:320}.pf .popitem:nth-child(12){--h:100}.pf .popitem:nth-child(13){--h:60}.pf .popitem:nth-child(14){--h:340}.pf .popitem:nth-child(15){--h:12}.pf .popitem:nth-child(16){--h:80}.pf .popitem:nth-child(17){--h:205}
+.pf .popitem:not([aria-pressed=true]){--c:hsl(var(--h) 75% 62%);
+background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,var(--surface)),color-mix(in srgb,var(--c) 13%,var(--soft)))!important;
+box-shadow:0 4px 0 color-mix(in srgb,var(--c) 38%,var(--line)),0 8px 14px -8px var(--shadow),inset 0 0 0 1.5px color-mix(in srgb,var(--c) 30%,var(--line))}
+.pf .popitem:not([aria-pressed=true]):active{box-shadow:0 1px 0 color-mix(in srgb,var(--c) 38%,var(--line)),inset 0 0 0 1.5px color-mix(in srgb,var(--c) 30%,var(--line))}
+.pf .popitem:not([aria-pressed=true]) span{background:color-mix(in srgb,var(--c) 38%,var(--surface))}
+.pf .popitem:not([aria-pressed=true]) small{color:color-mix(in srgb,var(--c) 35%,var(--sub))}
+
+/* 내가 고른 진로: 가로 한 줄 */
+.fsel{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px -18px 4px;padding:4px 18px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fsel::-webkit-scrollbar{display:none}
+.fpill{flex:none;white-space:nowrap;gap:6px;padding:7px 8px 7px 12px;font-size:16px;border-radius:14px}
+.fpill i{width:20px;height:20px;font-size:11px}
+
+/* 영수증: 한 화면에 맞추기 + 버튼 한 줄 */
+.rcv{padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(14px + env(safe-area-inset-bottom,0px));gap:10px;justify-content:flex-start;overflow:auto}
+.rhead{font-size:22px;margin:0}
+.sheet{margin-bottom:6px}
+.paper{padding:22px 20px 18px;font-size:15px;line-height:1.55}
+.paper hr{margin:10px 0}
+.rt{font-size:26px}.kv{margin:2px 0}.kv span{font-size:14px}.kv b{font-size:17px}
+.stamp{width:104px;height:104px;margin:12px auto 10px;font-size:28px;border-width:5px}
+.paper .rc{font-size:16px}
+.bars{height:38px;margin-top:10px}
+.rcv .acts{display:grid;grid-template-columns:1fr 1.25fr .75fr;gap:8px;width:min(370px,100%);flex-wrap:nowrap}
+.rcv .acts .btn{height:48px;padding:0 4px;border-radius:16px;font-size:15px;line-height:1;text-align:center;box-shadow:0 4px 0 rgba(20,70,140,.35)}
+.rcv .acts .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(20,70,140,.35)}
+.rmsg{min-height:20px;font-size:15px}
+/* 결정하기 버튼 */
+.decide{font-size:24px;padding:15px;margin:22px 0 10px}
+
+/* 책 카드 태그: 표지 아래에서 가로로 */
+.card .meta{clear:both;gap:6px;margin-top:10px}
+.card .tag{font-size:15px;padding:2px 12px;white-space:nowrap}
+
+/* 책 상세: 읽기 쉽게, 한눈에 */
+body{word-break:keep-all;overflow-wrap:break-word}
+.dhero{margin:6px 0 12px}.dhero h1{font-size:27px}.dhero .note{font-size:16px;margin:6px 0 0}
+.statgrid{gap:8px;margin:12px 0}
+.stat{border-radius:18px;padding:10px 4px}
+.stat small{font-size:14px}.stat b{font-size:20px;line-height:1.35}.stat em{font-size:13.5px}
+.box{border-radius:24px;padding:16px 18px;margin:12px 0}
+.box h3{font-size:19px;margin:0 0 10px}
+.box p{font-size:18px;line-height:1.65}
+.gain{gap:10px}.gain li{font-size:17px;line-height:1.5;gap:12px}
+.gi{width:40px;height:40px;border-radius:14px;font-size:22px}
+
+/* 굵은 글씨 + 형광펜 */
+body{font-family:'Jua','Gowun Dodum',sans-serif}
+.box p,.gain li,.sum,.card .note,.dhero .note{font-family:'Jua','Gowun Dodum',sans-serif;font-weight:400;letter-spacing:-.01em}
+.box p{font-size:18px}.gain li{font-size:17px}.sum{font-size:17.5px}
+mark{background:linear-gradient(transparent 38%,var(--mk) 38%);padding:0 2px;border-radius:4px;font-weight:400;-webkit-text-stroke:.3px currentColor}
+
+/* 상세 하단 링크 타일 */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 6px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;padding:8px 3px;border:0;border-radius:16px;background:var(--surface);color:var(--bd);text-decoration:none;text-align:center;box-shadow:0 3px 0 var(--line);font-family:'Jua','Gowun Dodum',sans-serif;line-height:1.2}
+.tile span{font-size:20px;line-height:1}.tile b{font-size:13px;font-weight:400}
+.tile:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+.tile.on{background:var(--fill);color:#fff;box-shadow:0 3px 0 #2f4fb8}
+
+/* 링크 타일 다듬기 */
+.tiles{gap:8px;margin:16px 0 8px}
+.tile{position:relative;gap:6px;min-height:76px;padding:10px 2px 9px;border-radius:18px;background:var(--surface);box-shadow:0 4px 0 var(--line),0 10px 16px -12px var(--shadow);justify-content:flex-start}
+.tile span{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;font-size:21px;background:var(--t1)}
+.tile:nth-child(1) span{background:var(--sun)}.tile:nth-child(2) span{background:var(--t1)}.tile:nth-child(3) span{background:var(--t3)}.tile:nth-child(4) span{background:var(--t4)}
+.tile b{font-size:12.5px;line-height:1.2;white-space:nowrap;color:var(--ink)}
+.tile i{position:absolute;top:6px;right:8px;font-style:normal;font-size:11px;line-height:1;color:var(--sub);opacity:.75}
+.tile:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.tile.on{background:linear-gradient(180deg,#6e9bff,#4a73ea);box-shadow:0 4px 0 #2f4fb8,0 10px 16px -10px rgba(60,90,230,.7)}
+.tile.on span{background:rgba(255,255,255,.28)}.tile.on b{color:#fff}
+
+/* 저장 버튼: 표지 왼쪽 위 동그란 별 */
+.cov{position:relative}
+.tile i{display:none}
+.sb{position:absolute;left:-9px;top:-9px;z-index:3;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:19px;line-height:1;font-style:normal;color:var(--sub);background:var(--surface);box-shadow:0 0 0 3px var(--surface),0 6px 12px -3px rgba(40,60,160,.4);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.7,.5,1),color .15s}
+.sb::before{content:"";position:absolute;inset:-8px;border-radius:50%}
+.sb:active{transform:scale(.88)}
+.sb.on{color:#ffbf1f}
+.shic{flex:none;margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--bd);box-shadow:var(--pill);-webkit-tap-highlight-color:transparent}.shic:active{transform:scale(.92)}
+.hscroll{display:flex;gap:8px;align-items:center;overflow-x:auto;padding:6px 4px 10px;margin:0 -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hscroll::-webkit-scrollbar{display:none}
+.hscroll .note{flex:none;margin:0 4px 0 0;white-space:nowrap}
+.shbtn{display:block;width:100%;margin:8px 0 0;text-align:center}
+.shbtn:disabled{opacity:.5}
+.simil{margin:34px 0 0;padding-top:22px;border-top:3px dotted var(--line)}
+.simil h2{margin:0 0 2px;font-size:24px}
+.simil .hrow{padding-top:10px}
+.simil .mini{width:148px}
+.shov{position:fixed;inset:0;z-index:9000;background:rgba(20,28,60,.5);display:flex;align-items:flex-start;justify-content:center;padding:calc(12vh + env(safe-area-inset-top,0px)) 16px 16px}
+.shbox{width:100%;max-width:460px;background:var(--surface);color:var(--ink);border-radius:28px;padding:20px 18px 18px;box-shadow:0 24px 48px -16px rgba(0,0,0,.5)}
+.shbox>b{display:block;font-size:22px;font-weight:400;color:var(--bd)}
+.shbox .note{margin:4px 0 10px}
+.shapps{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.shapps .btn{padding:12px 8px;font-size:18px;text-align:center;text-decoration:none;font-family:inherit}
+.shta{display:block;width:100%;height:130px;resize:none;border:0;border-radius:18px;padding:12px 14px;background:var(--soft);color:var(--ink);font:400 16px/1.5 'Gowun Dodum',sans-serif}
+.shrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.shrow .btn{flex:1 1 0;padding:12px 8px;font-size:18px;text-align:center}
+/* 저장됨 안내: 노란 별이 톡 뜨고 문구와 함께 사라짐 */
+.spop{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9999;pointer-events:none;display:flex;align-items:center;gap:8px;padding:8px 18px 8px 12px;border-radius:999px;background:rgba(31,42,77,.92);box-shadow:0 10px 20px -8px rgba(0,0,0,.45);transform:translateX(-50%);animation:spopUp 1.4s ease-out forwards}
+.spop i{font-style:normal;font-size:30px;line-height:1;color:#ffc61a;filter:drop-shadow(0 2px 4px rgba(255,170,0,.6));animation:spopStar .6s cubic-bezier(.34,1.7,.5,1) both}
+.spop b{font:400 19px/1 'Jua','Gowun Dodum',sans-serif;color:#fff;white-space:nowrap}
+.spop.off i{color:#b9c3dd;filter:none}
+@keyframes spopStar{0%{transform:scale(0) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes spopUp{0%{opacity:0;transform:translate(-50%,12px)}15%{opacity:1;transform:translate(-50%,0)}75%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-8px)}}
+@keyframes spopFade{0%{opacity:0}15%{opacity:1}75%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.spop{animation-name:spopFade}.spop i{animation:none}}
+/* 윗줄 정렬: 메뉴(☰) 버튼과 같은 높이·같은 모양 */
+.top{padding:11px 38px 17px 0}
+.shic{width:42px;height:42px;border-radius:var(--rc);box-shadow:none}
+/* 다크 모드: 밝게 고정돼 있던 색을 어둡게 맞춤 */
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .hero{background:radial-gradient(circle at 82% 12%,rgba(255,255,255,.14) 0 64px,transparent 65px),linear-gradient(155deg,#3a56c4,#2b3a8f 58%,#4a3fa8)}
+:root:not([data-theme="light"]) .hero::before,:root:not([data-theme="light"]) .hero::after{background:rgba(255,255,255,.08)}
+:root:not([data-theme="light"]) .hero .search button{background:var(--surface);color:var(--bd)}
+:root:not([data-theme="light"]) .act.main,:root:not([data-theme="light"]) .decide,:root:not([data-theme="light"]) .askgo,:root:not([data-theme="light"]) .cta .btn.fill{background:linear-gradient(145deg,#4a73ea,#5b4fd6)}
+:root:not([data-theme="light"]) .ov,:root:not([data-theme="light"]) .shov{background:rgba(6,10,28,.62)}
+:root:not([data-theme="light"]) .pop,:root:not([data-theme="light"]) .shbox{box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+:root:not([data-theme="light"]) .rcv{background:radial-gradient(circle at 14% 16%,rgba(120,160,255,.16) 0,transparent 30%),radial-gradient(circle at 90% 76%,rgba(90,120,220,.18) 0,transparent 34%),linear-gradient(165deg,#16224a 0%,#1f3a78 55%,#1a2f66 100%)}
+:root:not([data-theme="light"]) .rcv .btn:not(.fill){background:var(--surface);color:var(--bd)}
+:root:not([data-theme="light"]) .spop{background:rgba(238,242,255,.96);box-shadow:0 10px 20px -8px rgba(0,0,0,.6)}
+:root:not([data-theme="light"]) .spop b{color:#1f2a4d}
+:root:not([data-theme="light"]) .spop.off i{color:#6b7aa8}
+:root:not([data-theme="light"]) .cov svg{filter:brightness(.94) drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+:root:not([data-theme="light"]) mark{background:linear-gradient(transparent 28%,var(--mk) 28%);color:#fff}
+}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 82% 12%,rgba(255,255,255,.14) 0 64px,transparent 65px),linear-gradient(155deg,#3a56c4,#2b3a8f 58%,#4a3fa8)}
+:root[data-theme="dark"] .hero::before,:root[data-theme="dark"] .hero::after{background:rgba(255,255,255,.08)}
+:root[data-theme="dark"] .hero .search button{background:var(--surface);color:var(--bd)}
+:root[data-theme="dark"] .act.main,:root[data-theme="dark"] .decide,:root[data-theme="dark"] .askgo,:root[data-theme="dark"] .cta .btn.fill{background:linear-gradient(145deg,#4a73ea,#5b4fd6)}
+:root[data-theme="dark"] .ov,:root[data-theme="dark"] .shov{background:rgba(6,10,28,.62)}
+:root[data-theme="dark"] .pop,:root[data-theme="dark"] .shbox{box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+:root[data-theme="dark"] .rcv{background:radial-gradient(circle at 14% 16%,rgba(120,160,255,.16) 0,transparent 30%),radial-gradient(circle at 90% 76%,rgba(90,120,220,.18) 0,transparent 34%),linear-gradient(165deg,#16224a 0%,#1f3a78 55%,#1a2f66 100%)}
+:root[data-theme="dark"] .rcv .btn:not(.fill){background:var(--surface);color:var(--bd)}
+:root[data-theme="dark"] .spop{background:rgba(238,242,255,.96);box-shadow:0 10px 20px -8px rgba(0,0,0,.6)}
+:root[data-theme="dark"] .spop b{color:#1f2a4d}
+:root[data-theme="dark"] .spop.off i{color:#6b7aa8}
+:root[data-theme="dark"] .cov svg{filter:brightness(.94) drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+:root[data-theme="dark"] mark{background:linear-gradient(transparent 28%,var(--mk) 28%);color:#fff}
+/* 물어보기 화면: 앱 전체와 같은 글꼴(주아)로 통일 */
+.askta,.askta::placeholder,.askcard,.askcard p,.askcard small,.askcard .why,.asknote,.askquote,.askdiv,.askex button,.askbar button,.askmore,.askgo,.pop .popitem small{font-family:'Jua','Gowun Dodum',sans-serif;letter-spacing:-.01em}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+//<pure>
+const FIELDS={
+"의료·보건":{i:"🩺",w:"의사 간호사 약사 보건 의대 의학 병원 치료 환자 생명 응급 치과 한의 수의 물리치료 임상병리 방사선"},
+"IT·컴퓨터":{i:"💻",w:"개발자 프로그래머 프로그래밍 코딩 컴퓨터 인공지능 ai 앱 게임 데이터 보안 소프트웨어"},
+"공학":{i:"⚙️",w:"공학 엔지니어 기계 전기 반도체 건축 로봇 발명 기술 설계"},
+"자연과학·환경":{i:"🔬",w:"과학자 연구원 과학 물리 화학 생물 환경 우주 수학 지구 기후"},
+"교육":{i:"🎓",w:"교사 선생님 교육 교수 사범 강사"},
+"심리·상담":{i:"🧠",w:"상담 심리 임상 마음 정신 공감"},
+"법·행정":{i:"⚖️",w:"판사 검사 변호사 법률 법학 공무원 행정 정치 인권 헌법 외교"},
+"경영·경제":{i:"📈",w:"경영 경제 창업 마케팅 금융 회계 투자 사업"},
+"언론·미디어":{i:"📰",w:"기자 피디 방송 언론 미디어 뉴스 광고"},
+"예술·디자인":{i:"🎨",w:"디자이너 디자인 화가 미술 예술 영화 음악 사진 감독"},
+"사회·복지":{i:"🤝",w:"사회복지 사회복지사 복지 봉사 빈곤 돌봄 사회학 사회사업 요양 보육"},
+"역사·철학":{i:"🏛️",w:"역사 철학 사학 고고학 인문 윤리 사상 학예사"},
+"문학·창작":{i:"✍️",w:"작가 소설 시인 문학 국어 글쓰기 창작 웹툰 번역 출판 편집"},
+"스포츠·체육":{i:"🏃",w:"체육 스포츠 운동 선수 감독 코치 트레이너 마라톤 축구 야구 농구"},
+"식품·농업":{i:"🌾",w:"요리 요리사 셰프 영양 영양사 식품 농업 농부 조리 제과 제빵 바리스타 푸드"},
+"건축·도시":{i:"🏙️",w:"건축 건축가 도시 인테리어 조경 토목 부동산 도시계획"}};
+const RAW=`
+아픔이 길이 되려면|김승섭|의료·보건,법·행정,사회·복지|2017|보통|보통|사회적 차별과 불평등이 **사람의 몸과 건강**에 어떤 흔적을 남기는지 연구로 보여 줍니다.|사회역학, 보건 정책
+숨결이 바람 될 때|폴 칼라니티|의료·보건|2016|보통|쉬움|신경외과 의사가 **환자가 되어** 삶과 죽음, 의사의 소명을 돌아본 회고록입니다.|의사의 시선, 생명윤리
+아내를 모자로 착각한 남자|올리버 색스|의료·보건,심리·상담|1985|보통|보통|뇌 손상 환자들의 사례로 **뇌와 마음, 인간다움**을 탐구합니다.|신경과학, 임상 사례
+어떻게 죽을 것인가|아툴 가완디|의료·보건,사회·복지|2014|보통|보통|의사가 **노화와 죽음 앞에서 의료가 할 수 있는 일**이 무엇인지 묻습니다.|호스피스, 환자 중심 돌봄
+골든아워|이국종|의료·보건|2018|두꺼움|보통|중증외상 환자를 살리려는 **외상외과 의료 현장**의 기록입니다.|필수의료, 의료 현실
+만약은 없다|남궁인|의료·보건|2016|보통|쉬움|응급실 의사가 **생사의 경계에서 만난 사람들**의 이야기를 담았습니다.|응급의학, 에세이
+면역에 관하여|율라 비스|의료·보건,자연과학·환경|2014|보통|보통|예방접종을 둘러싼 불안을 따라가며 **면역과 공동체의 건강**을 풀어내는 에세이입니다.|백신, 공중보건
+페스트|알베르 카뮈|의료·보건,심리·상담|1947|보통|보통|전염병으로 봉쇄된 도시에서 **의사와 시민들이 보이는 선택**을 그린 소설입니다.|전염병 문학, 연대
+미움받을 용기|기시미 이치로·고가 후미타케|심리·상담|2013|보통|쉬움|아들러 심리학을 대화로 풀어 **내 삶은 내가 선택한다**는 생각을 이야기합니다.|아들러 심리학, 대화체
+죽음의 수용소에서|빅터 프랭클|심리·상담|1946|얇음|보통|수용소 경험을 바탕으로 **고통 속에서도 삶의 의미**를 찾는 길을 보여 줍니다.|로고테라피
+설득의 심리학|로버트 치알디니|심리·상담,경영·경제|1984|보통|쉬움|사람이 **설득당하는 원리**를 실험과 사례로 설명합니다.|사회심리, 마케팅
+스키너의 심리상자 열기|로렌 슬레이터|심리·상담|2004|보통|보통|심리학의 흐름을 바꾼 **유명한 실험들**을 소개합니다.|심리 실험, 연구 윤리
+당신이 옳다|정혜신|심리·상담,사회·복지|2018|보통|쉬움|상대의 마음을 평가하지 않고 **공감**하는 법을 말하는 심리 에세이입니다.|공감, 상담 태도
+코스모스|칼 세이건|자연과학·환경|1980|두꺼움|보통|우주와 생명의 역사를 따라가며 **과학적 사고방식**의 즐거움을 전합니다.|천문학, 과학 교양
+이기적 유전자|리처드 도킨스|자연과학·환경,의료·보건|1976|두꺼움|어려움|진화를 **유전자의 관점**에서 설명한 고전입니다.|진화생물학
+침묵의 봄|레이첼 카슨|자연과학·환경,식품·농업|1962|보통|보통|농약이 생태계를 해치는 과정을 고발해 **환경 운동의 출발점**이 된 책입니다.|환경 고발, 생태
+부분과 전체|베르너 하이젠베르크|자연과학·환경|1969|보통|어려움|양자역학을 만든 물리학자가 **동료 과학자들과 나눈 대화**로 현대 물리학을 돌아봅니다.|물리학사
+수학이 필요한 순간|김민형|자연과학·환경,IT·컴퓨터|2018|보통|보통|수학을 **생각하는 힘**으로 쓰는 법을 이야기합니다.|수학적 사고
+랩 걸|호프 자런|자연과학·환경|2016|보통|쉬움|식물학자의 **연구실과 과학자로서의 삶**을 솔직하게 쓴 회고록입니다.|연구자의 일상
+시간은 흐르지 않는다|카를로 로벨리|자연과학·환경|2017|보통|보통|물리학이 말하는 **시간의 정체**를 쉽게 풀어 씁니다.|현대 물리, 시간
+이중나선|제임스 왓슨|자연과학·환경,의료·보건|1968|보통|보통|DNA 구조를 발견한 과정을 **당사자가 직접** 쓴 이야기입니다.|분자생물학, 과학사
+다윈의 식탁|장대익|자연과학·환경|2014|두꺼움|보통|진화론을 둘러싼 **논쟁과 오해**를 쉽게 풀어 줍니다.|진화론, 토론
+총, 균, 쇠|재레드 다이아몬드|자연과학·환경,역사·철학|1997|두꺼움|보통|인류 문명의 격차가 **지리와 환경**에서 비롯됐다고 설명합니다.|문명사, 지리
+클린 코드|로버트 C. 마틴|IT·컴퓨터|2008|두꺼움|어려움|읽기 좋고 **유지보수하기 쉬운 코드**를 짜는 원칙을 알려 줍니다.|개발자 필독서
+컴퓨터과학이 여는 세계|이광근|IT·컴퓨터|2015|보통|보통|컴퓨터과학의 **핵심 아이디어**를 비전공자도 따라갈 수 있게 소개합니다.|컴퓨터과학 입문
+알고리즘, 인생을 계산하다|브라이언 크리스천·톰 그리피스|IT·컴퓨터|2016|보통|보통|컴퓨터 알고리즘을 **일상의 결정**에 적용해 봅니다.|알고리즘 교양
+대량살상 수학무기|캐시 오닐|IT·컴퓨터,법·행정|2016|보통|보통|알고리즘과 빅데이터가 **불공정을 키울 수 있음**을 경고합니다.|데이터 윤리
+해커와 화가|폴 그레이엄|IT·컴퓨터,경영·경제|2004|보통|보통|프로그래머를 **무언가 만드는 사람**으로 보고 창업과 창의성을 다룬 에세이 모음입니다.|창업, 개발 문화
+AI 2041|리카이푸·천치우판|IT·컴퓨터|2021|보통|쉬움|AI가 바꿀 **20년 뒤 세상**을 소설과 해설로 그립니다.|인공지능, 미래
+디자인과 인간 심리|도널드 노먼|예술·디자인,IT·컴퓨터,공학|1988|보통|보통|왜 어떤 물건은 쓰기 어려운지 **사용자 중심 디자인**의 원리로 설명합니다.|UX, 제품 디자인
+칩 워|크리스 밀러|공학,IT·컴퓨터,경영·경제|2022|두꺼움|보통|반도체를 둘러싼 **국가와 기업의 경쟁**의 역사를 다룹니다.|반도체 산업
+로봇의 부상|마틴 포드|공학,경영·경제|2015|보통|보통|자동화와 AI가 **일자리와 사회**에 미칠 영향을 전망합니다.|자동화, 미래 직업
+도시는 무엇으로 사는가|유현준|공학,예술·디자인,건축·도시|2014|보통|쉬움|건축가가 **도시와 건축 공간**이 사람에게 미치는 영향을 풀어냅니다.|건축, 도시
+연필|헨리 페트로스키|공학|1989|보통|보통|연필 하나로 **공학과 디자인의 역사**를 살펴봅니다.|공학적 사고
+창가의 토토|구로야나기 테츠코|교육|1981|보통|쉬움|자유로운 학교에서 자란 **어린 소녀의 실화**로 아이를 존중하는 교육을 보여 줍니다.|교육 에세이
+죽은 시인의 사회|N. H. 클라인바움|교육,예술·디자인|1988|보통|쉬움|엄격한 학교에 부임한 교사와 학생들의 **자기 길 찾기**를 그린 소설입니다.|교사와 제자
+아이들은 어떻게 배우는가|존 홀트|교육,심리·상담|1967|보통|보통|아이들이 배우는 모습을 관찰해 **학습과 이해**의 본모습을 돌아봅니다.|학습 이론
+공부의 배신|윌리엄 데레저위츠|교육|2014|보통|보통|명문대 교육이 **순응적인 우등생**을 만든다고 비판하며 진짜 공부를 묻습니다.|대학 교육 비판
+페다고지|파울루 프레이리|교육,법·행정|1968|보통|어려움|교육이 **억압받는 사람들의 해방**과 이어져야 한다고 주장합니다.|비판적 교육학
+에밀|장 자크 루소|교육|1762|두꺼움|어려움|아이를 **자연스럽게 기르는 교육**의 이상을 쓴 고전입니다.|교육 고전
+판사유감|문유석|법·행정|2014|보통|쉬움|현직 판사가 **법원과 재판**의 현실을 솔직하게 쓴 에세이입니다.|법조인의 일
+어떤 양형 이유|박주영|법·행정|2019|보통|쉬움|판사가 **판결을 내리며 한 고민**을 풀어낸 에세이입니다.|재판, 양형
+정의란 무엇인가|마이클 샌델|법·행정,경영·경제|2009|보통|보통|사례를 통해 **옳고 정의로운 것**이 무엇인지 토론합니다.|정치철학
+선량한 차별주의자|김지혜|법·행정,교육,사회·복지|2019|보통|쉬움|우리가 **무심코 하는 차별**을 돌아보게 합니다.|평등, 인권
+넛지|리처드 탈러·캐스 선스타인|경영·경제,법·행정|2008|보통|보통|작은 환경 설계로 **더 나은 선택**을 이끄는 방법을 설명합니다.|행동경제학, 정책
+생각에 관한 생각|대니얼 카너먼|경영·경제,심리·상담|2011|두꺼움|어려움|사람의 **빠른 생각과 느린 생각**이 판단을 어떻게 만드는지 설명합니다.|행동경제학, 인지심리
+팩트풀니스|한스 로슬링 외|경영·경제,언론·미디어|2018|보통|쉬움|세상을 **데이터로 바로 보는 법**을 알려 줍니다.|데이터 리터러시
+장하준의 경제학 강의|장하준|경영·경제|2014|보통|보통|경제학의 **주요 이론들**을 쉽게 소개합니다.|경제학 입문
+돈으로 살 수 없는 것들|마이클 샌델|경영·경제,법·행정|2012|보통|보통|시장이 **어디까지 들어와도 되는지** 도덕적으로 묻습니다.|시장과 윤리
+피터 드러커의 자기경영노트|피터 드러커|경영·경제|1999|보통|보통|지식 노동자가 **스스로를 경영**하는 방법을 다룹니다.|자기관리, 경영학
+죽도록 즐기기|닐 포스트먼|언론·미디어|1985|보통|보통|TV와 대중매체가 **공적 담론을 오락으로** 바꾼다고 비판합니다.|미디어 비평
+미디어의 이해|마셜 매클루언|언론·미디어|1964|두꺼움|어려움|**미디어 자체가 메시지**라는 관점으로 매체와 사회를 분석한 고전입니다.|미디어 이론
+저널리즘의 기본원칙|빌 코바치·톰 로젠스틸|언론·미디어|2001|보통|보통|기자가 지켜야 할 **진실과 독립성** 같은 원칙을 정리합니다.|기자 윤리
+뉴스의 시대|알랭 드 보통|언론·미디어|2014|보통|보통|뉴스가 **우리의 삶과 생각**에 미치는 영향을 철학적으로 짚습니다.|뉴스 읽기
+서양미술사|에른스트 곰브리치|예술·디자인|1950|두꺼움|보통|고대부터 현대까지 **서양 미술의 흐름**을 한 줄기로 안내합니다.|미술사 입문
+방구석 미술관|조원재|예술·디자인|2018|보통|쉬움|화가들의 **삶과 이야기**로 미술에 입문하게 합니다.|미술 교양
+오주석의 한국의 미 특강|오주석|예술·디자인|2003|보통|보통|우리 옛 그림을 **어떻게 볼지** 알려 줍니다.|한국 미술
+디자인의 디자인|하라 켄야|예술·디자인|2003|보통|보통|익숙한 것을 **새롭게 보게 하는 디자인** 철학을 다룹니다.|디자인 철학
+사회학적 상상력|C. 라이트 밀스|사회·복지,역사·철학|1959|보통|어려움|개인의 고민을 **사회 구조와 역사**와 연결해서 바라보는 눈을 제시합니다.|사회학 고전
+평등해야 건강하다|리처드 윌킨슨·케이트 피킷|사회·복지,의료·보건|2009|보통|보통|소득 격차가 큰 사회일수록 **건강과 사회 문제**가 심해진다는 근거를 보여 줍니다.|불평등과 건강
+불평등의 대가|조지프 스티글리츠|사회·복지,경영·경제|2012|보통|보통|경제적 불평등이 **경제와 민주주의**를 해친다고 주장합니다.|경제학자의 진단
+피로사회|한병철|사회·복지,역사·철학|2010|얇음|어려움|현대 사회가 **스스로를 몰아붙이는 성과 사회**가 되었다고 분석합니다.|짧은 분량, 현대 철학
+공정하다는 착각|마이클 샌델|사회·복지,법·행정,경영·경제|2020|보통|보통|능력주의가 낳는 **공정함의 착각**과 그 문제를 묻습니다.|능력주의 비판
+소유냐 존재냐|에리히 프롬|사회·복지,심리·상담|1976|보통|보통|삶의 방식을 **소유 중심과 존재 중심**으로 나누어 살핍니다.|사회심리, 고전
+사피엔스|유발 하라리|역사·철학|2011|두꺼움|보통|인류가 **인지·농업·과학 혁명**을 거치며 세상을 바꿔 온 과정을 풀어냅니다.|인류사
+소피의 세계|요슈타인 가아더|역사·철학|1991|두꺼움|쉬움|소설 형식으로 **서양 철학의 역사**를 따라가며 철학에 입문하게 합니다.|철학 입문 소설
+역사란 무엇인가|E. H. 카|역사·철학|1961|보통|보통|역사를 **현재와 과거의 대화**로 보는 관점을 설명합니다.|역사 이론
+군주론|니콜로 마키아벨리|역사·철학,법·행정|1532|얇음|보통|통치자가 **권력을 얻고 지키는 법**을 현실적으로 논한 정치 고전입니다.|정치사상
+자유론|존 스튜어트 밀|역사·철학,법·행정|1859|보통|어려움|개인의 **자유와 그 한계**를 논하는 고전입니다.|자유주의 사상
+철학의 위안|알랭 드 보통|역사·철학,심리·상담|2000|보통|쉬움|철학자들의 생각으로 **일상의 불안과 좌절**을 다루는 법을 이야기합니다.|철학 에세이
+행복의 정복|버트런드 러셀|역사·철학,심리·상담|1930|보통|보통|불행의 원인을 살피고 **행복해지는 태도**를 제안합니다.|철학자의 행복론
+월든|헨리 데이비드 소로|역사·철학,자연과학·환경,문학·창작|1854|보통|보통|숲속 오두막에서 지낸 시간을 바탕으로 **단순한 삶**의 가치를 이야기합니다.|자연과 삶
+시민의 불복종|헨리 데이비드 소로|법·행정,역사·철학|1849|얇음|보통|부당한 정부와 법에 **양심에 따라 저항할 권리**를 논합니다.|저항 사상
+나의 문화유산답사기|유홍준|역사·철학,예술·디자인|1993|보통|쉬움|**우리 문화유산**을 이야기로 풀어 주는 답사 기행문입니다.|한국사, 답사
+어린 왕자|생텍쥐페리|문학·창작|1943|얇음|쉬움|사막에 불시착한 조종사와 어린 왕자의 만남으로 **어른들이 잊은 것**을 돌아보게 합니다.|짧은 고전
+데미안|헤르만 헤세|문학·창작,심리·상담|1919|얇음|보통|한 소년이 **자기 자신이 되어 가는 과정**을 그린 성장소설입니다.|성장소설
+동물농장|조지 오웰|문학·창작,법·행정|1945|얇음|쉬움|동물들의 혁명 이야기로 **권력이 변질되는 과정**을 풍자합니다.|정치 풍자
+1984|조지 오웰|문학·창작,언론·미디어|1949|보통|보통|감시와 선전으로 **생각까지 통제하는 사회**를 그린 소설입니다.|디스토피아
+변신|프란츠 카프카|문학·창작|1915|얇음|보통|어느 날 벌레로 변한 남자와 **가족의 달라지는 태도**를 그립니다.|실존, 짧은 분량
+이방인|알베르 카뮈|문학·창작,역사·철학|1942|얇음|보통|무심해 보이는 주인공을 통해 **삶의 부조리**를 묻는 소설입니다.|부조리 문학
+소년이 온다|한강|문학·창작,역사·철학|2014|얇음|보통|1980년 광주를 배경으로 **그날을 겪은 사람들**의 이야기를 따라갑니다.|한국 현대 소설
+아몬드|손원평|문학·창작,심리·상담|2017|보통|쉬움|감정을 느끼기 어려운 소년이 **사람들과 관계 맺으며 변해 가는** 이야기입니다.|청소년 소설
+82년생 김지영|조남주|문학·창작,사회·복지|2016|보통|쉬움|한 여성의 삶으로 **일상 속 성차별**을 보여 주는 소설입니다.|사회 문제 소설
+유혹하는 글쓰기|스티븐 킹|문학·창작|2000|보통|쉬움|소설가가 자신의 삶과 경험으로 **글쓰기의 방법**을 알려 줍니다.|작법
+글쓰기 생각쓰기|윌리엄 진서|문학·창작,언론·미디어|1976|보통|쉬움|군더더기 없이 **명료하게 쓰는 법**을 알려 주는 글쓰기 책입니다.|논픽션 글쓰기
+책은 도끼다|박웅현|문학·창작,예술·디자인,언론·미디어|2011|보통|쉬움|광고인이 책을 읽으며 **느끼는 힘을 키우는 방법**을 이야기합니다.|독서법, 광고
+나의 라임오렌지나무|J. M. 바스콘셀로스|문학·창작|1968|보통|쉬움|가난한 소년 제제가 **아픔 속에서 자라는 과정**을 그린 소설입니다.|성장소설
+달리기를 말할 때 내가 하고 싶은 이야기|무라카미 하루키|스포츠·체육,문학·창작|2007|얇음|쉬움|소설가가 **달리기와 글쓰기**의 공통점을 풀어낸 에세이입니다.|마라톤 에세이
+머니볼|마이클 루이스|스포츠·체육,경영·경제|2003|보통|보통|가난한 야구단이 **데이터 분석**으로 팀을 꾸린 실화를 담았습니다.|스포츠 데이터
+본 투 런|크리스토퍼 맥두걸|스포츠·체육,의료·보건|2009|보통|쉬움|달리기와 인간의 몸, **타고난 달리는 능력**을 취재와 모험으로 풀어냅니다.|러닝, 운동과학
+운동화 신은 뇌|존 레이티|스포츠·체육,의료·보건,교육|2008|보통|보통|운동이 **뇌와 마음, 학습**에 미치는 영향을 설명합니다.|운동의 뇌과학
+슈독|필 나이트|스포츠·체육,경영·경제|2016|두꺼움|쉬움|운동화 사업을 **맨손으로 일군 창업자**의 회고록입니다.|스포츠 브랜드 창업
+그릿|앤절라 더크워스|심리·상담,교육,스포츠·체육|2016|보통|쉬움|재능보다 **열정과 끈기**가 성공을 가른다는 연구를 소개합니다.|끈기, 자기계발
+아웃라이어|말콤 글래드웰|스포츠·체육,경영·경제,심리·상담|2008|보통|쉬움|성공한 사람들의 **환경과 노력, 기회**를 사례로 짚습니다.|성공의 조건
+잡식동물의 딜레마|마이클 폴란|식품·농업,자연과학·환경|2006|두꺼움|보통|우리가 먹는 음식이 **어디서 어떻게 오는지** 따라가 보는 책입니다.|먹거리 추적
+푸드 룰|마이클 폴란|식품·농업,의료·보건|2008|얇음|쉬움|무엇을 먹을지 고르는 **간단한 원칙들**을 모았습니다.|식생활
+소금|마크 쿨란스키|식품·농업,역사·철학|2002|보통|쉬움|소금 하나로 **세계 역사**를 훑어봅니다.|음식으로 보는 역사
+음식과 요리|해럴드 맥기|식품·농업,자연과학·환경|1984|두꺼움|어려움|조리 과정을 **과학의 눈**으로 설명하는 사전식 책입니다.|요리과학
+조화로운 삶|헬렌 니어링·스콧 니어링|식품·농업,자연과학·환경,역사·철학|1954|보통|쉬움|도시를 떠나 **자급자족하며 사는 삶**을 기록한 책입니다.|귀농, 소박한 삶
+오래된 미래|헬레나 노르베리-호지|식품·농업,자연과학·환경|1991|보통|보통|라다크 사람들의 삶으로 **지속 가능한 공동체**를 생각합니다.|전통 공동체
+죽음의 밥상|피터 싱어·짐 메이슨|식품·농업,법·행정|2006|보통|보통|세 가정의 식탁을 따라가며 **먹는 일의 윤리**를 묻습니다.|식품 윤리
+어디서 살 것인가|유현준|건축·도시|2018|보통|쉬움|건축가가 **우리가 사는 공간**이 삶과 생각을 어떻게 바꾸는지 설명합니다.|주거와 건축
+미국 대도시의 죽음과 삶|제인 제이콥스|건축·도시,사회·복지|1961|두꺼움|어려움|좋은 도시는 **다양한 사람이 오가는 거리**에서 만들어진다고 주장합니다.|도시계획 고전
+행복의 건축|알랭 드 보통|건축·도시,예술·디자인|2006|보통|보통|건축과 공간이 **우리 기분과 행복**에 미치는 영향을 이야기합니다.|건축 에세이
+건축을 향하여|르 코르뷔지에|건축·도시,예술·디자인|1923|보통|어려움|근대 건축의 원칙을 선언한 **건축가의 글 모음**입니다.|근대 건축
+건축가 없는 건축|버나드 루도프스키|건축·도시,예술·디자인|1964|얇음|보통|전통 마을의 집들로 **건축가 없이 지어진 건축**의 지혜를 보여 줍니다.|토속 건축
+암: 만병의 황제|싯다르타 무케르지|의료·보건,자연과학·환경|2010|두꺼움|보통|암의 역사와 **치료를 둘러싼 도전**을 환자와 의사의 시선으로 따라갑니다.|질병의 역사
+유전자의 내밀한 역사|싯다르타 무케르지|의료·보건,자연과학·환경|2016|두꺼움|보통|유전자 발견의 역사와 **유전학이 던지는 질문**을 다룹니다.|유전학
+헨리에타 랙스의 불멸의 삶|레베카 스클루트|의료·보건,자연과학·환경,법·행정|2010|보통|보통|한 환자의 세포가 **의학 연구**에 쓰이게 된 이야기와 연구 윤리를 다룹니다.|생명윤리
+죽음과 죽어감|엘리자베스 퀴블러로스|의료·보건,심리·상담|1969|보통|보통|죽음을 앞둔 환자들과의 만남으로 **죽음을 받아들이는 과정**을 살핍니다.|호스피스, 돌봄
+뮤지코필리아|올리버 색스|의료·보건,예술·디자인|2007|보통|보통|음악이 **뇌와 사람**에 미치는 영향을 환자 사례로 풀어냅니다.|음악과 뇌
+닥터스 씽킹|제롬 그루프먼|의료·보건|2007|보통|보통|의사가 **어떻게 진단하고 판단하는지**, 왜 오진이 생기는지 살핍니다.|임상 판단
+인간은 왜 병에 걸리는가|랜돌프 네스·조지 윌리엄스|의료·보건,자연과학·환경|1994|보통|보통|진화의 관점에서 **질병이 생기는 까닭**을 설명합니다.|진화의학
+코드|찰스 펫졸드|IT·컴퓨터,공학|2000|보통|보통|신호 체계에서 시작해 **컴퓨터가 동작하는 원리**를 차근차근 쌓아 올립니다.|컴퓨터 원리
+실용주의 프로그래머|앤드루 헌트·데이비드 토머스|IT·컴퓨터|1999|보통|보통|개발자가 **일을 잘하는 방법과 태도**를 팁으로 정리했습니다.|개발자 태도
+마스터 알고리즘|페드로 도밍고스|IT·컴퓨터,자연과학·환경|2015|보통|어려움|머신러닝의 **여러 학파**를 소개합니다.|머신러닝 교양
+라이프 3.0|맥스 테그마크|IT·컴퓨터,자연과학·환경,법·행정|2017|보통|보통|AI가 일상이 된 **미래 사회의 쟁점**을 다룹니다.|AI 미래
+제로 투 원|피터 틸|IT·컴퓨터,경영·경제|2014|보통|쉬움|**남들이 하지 않은 것**을 만드는 창업 철학을 이야기합니다.|스타트업
+린 스타트업|에릭 리스|경영·경제,IT·컴퓨터|2011|보통|보통|작게 만들고 빠르게 검증하는 **창업 방식**을 소개합니다.|창업 방법론
+특이점이 온다|레이 커즈와일|IT·컴퓨터,공학|2005|두꺼움|어려움|기술이 인간의 지능을 넘어서는 **특이점**을 전망합니다.|미래학
+히든 피겨스|마고 리 셰털리|공학,자연과학·환경,사회·복지|2016|보통|쉬움|NASA에서 일한 **흑인 여성 수학자들**의 실화를 담았습니다.|우주 개발, 실화
+마션|앤디 위어|공학,자연과학·환경,문학·창작|2011|보통|쉬움|화성에 홀로 남은 우주비행사가 **과학과 공학으로 살아남는** 소설입니다.|SF 소설
+미래의 물리학|미치오 카쿠|공학,자연과학·환경|2011|두꺼움|보통|물리학이 바꿀 **앞으로 백 년의 기술**을 전망합니다.|미래 기술
+생각의 탄생|로버트 루트번스타인·미셸 루트번스타인|교육,예술·디자인,자연과학·환경|2007|두꺼움|보통|예술가와 과학자들이 쓴 **창의적 사고법**을 정리합니다.|창의성
+여섯 번째 대멸종|엘리자베스 콜버트|자연과학·환경|2014|보통|보통|지금 **생물 대멸종**이 진행 중인지 현장 취재로 따라갑니다.|생태, 멸종
+이것이 모든 것을 바꾼다|나오미 클라인|자연과학·환경,경영·경제,법·행정|2014|두꺼움|어려움|기후위기와 **경제 체제**의 관계를 짚습니다.|기후위기
+거의 모든 것의 역사|빌 브라이슨|자연과학·환경,역사·철학|2003|두꺼움|쉬움|우주의 탄생부터 인간까지 **과학의 이야기**를 재미있게 훑습니다.|과학 교양
+시간의 역사|스티븐 호킹|자연과학·환경|1988|보통|어려움|빅뱅과 블랙홀 등 **우주의 기원과 운명**을 일반 독자에게 설명합니다.|우주론
+창백한 푸른 점|칼 세이건|자연과학·환경|1994|보통|보통|우주에서 본 지구라는 **작은 점**을 통해 인류의 자리를 생각합니다.|우주와 인류
+페르마의 마지막 정리|사이먼 싱|자연과학·환경|1997|보통|보통|수백 년 난제를 **증명한 수학자들**의 이야기를 따라갑니다.|수학사
+과학혁명의 구조|토머스 쿤|자연과학·환경,역사·철학|1962|보통|어려움|과학이 **패러다임의 전환**으로 발전한다는 관점을 제시합니다.|과학철학
+털 없는 원숭이|데즈먼드 모리스|자연과학·환경|1967|보통|쉬움|인간을 **동물학자의 눈**으로 관찰해 본 책입니다.|인간 행동
+마인드셋|캐럴 드웩|교육,심리·상담|2006|보통|쉬움|능력은 **노력으로 자란다**고 믿는 태도의 힘을 연구로 보여 줍니다.|성장 마인드
+서머힐|A. S. 닐|교육|1960|보통|보통|아이의 자유를 존중하는 **대안 학교의 교육 실험**을 소개합니다.|대안교육
+몰입|미하이 칙센트미하이|심리·상담,교육|1990|보통|보통|사람이 **깊이 빠져드는 상태**가 행복과 어떻게 이어지는지 설명합니다.|몰입 이론
+민주주의와 교육|존 듀이|교육,법·행정|1916|두꺼움|어려움|교육을 **민주적 삶의 방식**과 연결해 논한 교육철학 고전입니다.|교육철학
+사랑의 기술|에리히 프롬|심리·상담,역사·철학|1956|얇음|보통|사랑을 **배우고 익혀야 하는 기술**로 보고 그 요소를 설명합니다.|사랑과 관계
+꿈의 해석|지그문트 프로이트|심리·상담|1899|두꺼움|어려움|꿈을 **무의식의 표현**으로 해석한 정신분석의 출발점입니다.|정신분석 고전
+인간과 상징|카를 구스타프 융|심리·상담|1964|보통|어려움|꿈과 상징으로 **무의식**을 이해하는 융의 입문서입니다.|분석심리학
+상처 입은 치유자|헨리 나우웬|심리·상담,사회·복지|1972|얇음|보통|자신의 아픔을 **돌봄과 상담의 힘**으로 삼는 길을 이야기합니다.|돌봄의 자세
+사회계약론|장 자크 루소|법·행정,역사·철학|1762|보통|어려움|국가의 권위는 **시민의 합의**에서 나온다고 논합니다.|정치철학 고전
+국가는 왜 실패하는가|대런 애스모글루·제임스 로빈슨|법·행정,경영·경제,역사·철학|2012|두꺼움|보통|나라의 번영과 가난을 가르는 것이 **제도**라고 주장합니다.|정치경제
+법의 정신|몽테스키외|법·행정,역사·철학|1748|두꺼움|어려움|법과 정치제도를 비교하며 **권력 분립**의 생각을 세운 고전입니다.|법사상
+21세기 자본|토마 피케티|경영·경제,사회·복지|2013|두꺼움|어려움|오랜 통계로 **부의 불평등**이 커지는 원리를 분석합니다.|경제 불평등
+국부론|애덤 스미스|경영·경제|1776|두꺼움|어려움|분업과 시장이 **나라의 부**를 키운다고 설명한 경제학의 출발점입니다.|경제학 고전
+프리코노믹스|스티븐 레빗·스티븐 더브너|경영·경제|2005|보통|쉬움|통계로 **일상의 숨은 원리**를 파헤치는 경제학 책입니다.|경제학 교양
+좋은 기업을 넘어 위대한 기업으로|짐 콜린스|경영·경제|2001|보통|보통|오래 앞서가는 기업들의 **공통점**을 조사한 경영서입니다.|경영 사례
+돈의 심리학|모건 하우절|경영·경제,심리·상담|2020|보통|쉬움|부는 지식보다 **행동**에 달려 있다고 이야기합니다.|돈과 습관
+블랙 스완|나심 니콜라스 탈레브|경영·경제|2007|두꺼움|어려움|예측하기 어려운 **드문 사건**이 세상을 바꾼다고 설명합니다.|불확실성
+여론|월터 리프먼|언론·미디어|1922|두꺼움|어려움|사람들이 **머릿속 그림**으로 세상을 이해하고 여론이 만들어지는 과정을 분석합니다.|여론 이론
+생각 조종자들|일라이 패리저|언론·미디어,IT·컴퓨터|2011|보통|보통|알고리즘이 **보고 싶은 것만** 보여 주는 필터 버블 문제를 다룹니다.|알고리즘과 정보
+노 로고|나오미 클라인|언론·미디어,경영·경제|1999|두꺼움|어려움|브랜드와 광고가 **세상을 지배하는 방식**을 비판합니다.|브랜드 비판
+스토리|로버트 맥키|언론·미디어,문학·창작,예술·디자인|1997|두꺼움|어려움|영화와 이야기를 **구조적으로 쓰는 법**을 가르쳐 주는 작법서입니다.|시나리오 작법
+다른 방식으로 보기|존 버거|예술·디자인,언론·미디어|1972|얇음|보통|그림과 이미지를 **어떻게 보는지**에 대한 생각을 바꿔 줍니다.|이미지 읽기
+아티스트 웨이|줄리아 캐머런|예술·디자인,심리·상담|1992|보통|쉬움|창조성을 되살리는 **12주 훈련**을 안내합니다.|창작 훈련
+디자인에 집중하라|팀 브라운|예술·디자인,경영·경제|2009|보통|보통|디자이너의 사고방식으로 **문제를 푸는 법**을 기업에 소개합니다.|디자인 씽킹
+나쁜 과학|벤 골드에이커|의료·보건,자연과학·환경,언론·미디어|2008|보통|보통|사이비 의학과 엉터리 건강 정보를 **근거로 따져 보는 법**을 알려 줍니다.|근거 중심 의학
+우리는 왜 잠을 자는가|매슈 워커|의료·보건,자연과학·환경,심리·상담|2017|보통|쉬움|수면 연구자가 **잠이 몸과 뇌에 하는 일**을 설명합니다.|수면과학
+죽음이란 무엇인가|셸리 케이건|역사·철학,의료·보건|2012|두꺼움|보통|예일대 철학 강의로 **죽음과 삶의 의미**를 차근차근 따져 봅니다.|생명윤리, 철학 강의
+제4차 산업혁명|클라우스 슈밥|IT·컴퓨터,공학,경영·경제|2016|보통|쉬움|AI와 로봇이 **산업과 일자리**를 어떻게 바꿀지 전망합니다.|미래 산업
+히트 리프레시|사티아 나델라|IT·컴퓨터,경영·경제|2017|보통|쉬움|마이크로소프트 CEO가 **공감과 배움의 리더십**으로 회사를 바꾼 이야기입니다.|기업 혁신
+AI 슈퍼파워|리카이푸|IT·컴퓨터,경영·경제|2018|보통|쉬움|미국과 중국이 벌이는 **AI 경쟁**과 사회 변화를 짚어 줍니다.|인공지능 산업
+일론 머스크|애슐리 반스|공학,IT·컴퓨터,경영·경제|2015|두꺼움|쉬움|전기차와 로켓에 도전한 **창업가의 삶**을 취재로 따라갑니다.|도전, 평전
+엘러건트 유니버스|브라이언 그린|자연과학·환경|1999|두꺼움|어려움|끈이론으로 **우주의 가장 깊은 원리**에 다가가는 물리학 교양서입니다.|현대 물리
+파인만의 여섯 가지 물리 이야기|리처드 파인만|자연과학·환경|1994|보통|보통|노벨상 물리학자가 **물리의 핵심 개념**을 쉽고 재미있게 풀어 줍니다.|물리 강의
+사라진 스푼|샘 킨|자연과학·환경|2010|보통|쉬움|주기율표 속 원소에 얽힌 **놀라운 이야기**를 모았습니다.|화학 교양
+정재승의 과학 콘서트|정재승|자연과학·환경|2001|보통|쉬움|카오스, 뇌, 복잡계 같은 **현대 과학**을 일상 이야기로 풀어냅니다.|과학 교양
+교육의 목적|앨프리드 화이트헤드|교육,역사·철학|1929|보통|어려움|지식을 외우는 데 그치지 않고 **살아 있는 배움**이 되어야 한다고 말합니다.|교육철학
+공부란 무엇인가|김영민|교육,역사·철학|2020|보통|보통|인문학자가 **왜, 어떻게 공부하는가**를 솔직하게 이야기합니다.|공부의 의미
+감정은 어떻게 만들어지는가|리사 펠드먼 배럿|심리·상담,자연과학·환경|2017|보통|어려움|감정이 **뇌에서 구성되는 과정**을 신경과학으로 설명합니다.|뇌과학, 감정
+행복의 기원|서은국|심리·상담,자연과학·환경|2014|보통|쉬움|행복을 **생존과 진화**의 관점에서 풀어 설명합니다.|행복 심리
+어떻게 민주주의는 무너지는가|스티븐 레비츠키·대니얼 지블랫|법·행정,역사·철학|2018|보통|보통|민주주의가 **선거로 뽑힌 지도자**에 의해 약해지는 과정을 보여 줍니다.|정치학
+원칙|레이 달리오|경영·경제|2017|두꺼움|보통|투자자가 **삶과 일의 원칙**을 정리해 소개합니다.|의사결정, 경영
+경제학 콘서트|팀 하포드|경영·경제|2005|보통|쉬움|커피 한 잔의 가격 같은 **일상 속 경제 원리**를 풀어 줍니다.|경제학 교양
+규칙은 없다|리드 헤이스팅스·에린 마이어|경영·경제|2020|보통|쉬움|넷플릭스가 **자유와 책임**으로 일하는 문화를 만든 방법을 소개합니다.|조직 문화
+사진에 관하여|수전 손택|언론·미디어,예술·디자인|1977|보통|어려움|사진이 **우리가 세상을 보는 방식**을 어떻게 바꾸는지 비평합니다.|사진 비평
+가난의 종말|제프리 삭스|사회·복지,경영·경제|2005|두꺼움|보통|극심한 빈곤을 **끝낼 수 있는 길**을 경제학자가 제안합니다.|빈곤 해결
+명상록|마르쿠스 아우렐리우스|역사·철학,심리·상담|180|보통|보통|로마 황제가 스스로에게 쓴 **마음 다스리는 글**입니다.|스토아 철학
+호모 데우스|유발 하라리|역사·철학,IT·컴퓨터,자연과학·환경|2015|두꺼움|보통|기술이 발달한 **미래의 인류**가 어떤 모습일지 상상합니다.|미래 인류
+채식주의자|한강|문학·창작|2007|보통|보통|어느 날 고기를 거부한 여성과 **그를 둘러싼 사람들**을 그린 소설입니다.|한국 현대 소설
+노인과 바다|어니스트 헤밍웨이|문학·창작|1952|얇음|쉬움|늙은 어부가 거대한 물고기와 **끝까지 맞서는** 이야기입니다.|짧은 고전
+멋진 신세계|올더스 헉슬리|문학·창작,자연과학·환경|1932|보통|보통|기술로 **행복이 관리되는 사회**를 그린 디스토피아 소설입니다.|과학과 사회
+연금술사|파울로 코엘료|문학·창작|1988|얇음|쉬움|양치기 소년이 **자신의 보물**을 찾아 떠나는 여정입니다.|꿈과 여행
+인간 실격|다자이 오사무|문학·창작,심리·상담|1948|얇음|보통|세상과 어울리지 못하는 한 사람의 **고백**을 담은 소설입니다.|일본 문학
+사커노믹스|사이먼 쿠퍼·스테판 심스키|스포츠·체육,경영·경제|2009|보통|보통|축구를 **데이터와 경제학**으로 분석해 새롭게 보게 합니다.|스포츠 분석
+식탁 위의 한국사|주영하|식품·농업,역사·철학|2013|보통|쉬움|우리가 먹어 온 음식으로 **한국의 역사와 문화**를 읽습니다.|음식 문화사
+채식의 배신|리어 키스|식품·농업,자연과학·환경|2009|보통|보통|채식 이야기를 의심하며 **먹거리와 환경**을 다시 생각하게 합니다.|먹거리 논쟁
+짚 한 오라기의 혁명|후쿠오카 마사노부|식품·농업,자연과학·환경|1975|보통|쉬움|농약과 쟁기 없이 짓는 **자연 농법**을 이야기합니다.|자연 농법
+도시의 승리|에드워드 글레이저|건축·도시,경영·경제|2011|두꺼움|보통|도시가 **사람과 경제**를 어떻게 키우는지 설명합니다.|도시 경제
+빈자의 미학|승효상|건축·도시,예술·디자인|1996|보통|보통|건축가가 **비움과 절제**의 건축을 이야기합니다.|한국 건축 에세이
+공간의 시학|가스통 바슐라르|건축·도시,문학·창작,역사·철학|1957|보통|어려움|집과 다락방, 구석 같은 **공간이 상상력에 주는 힘**을 시적으로 풀어낸 철학서입니다.|공간 철학
+서울은 깊다|전우용|건축·도시,역사·철학|2008|보통|쉬움|서울의 거리와 건물에 **숨은 역사**를 읽어 내는 도시 인문 에세이입니다.|도시 인문
+공간의 미래|유현준|건축·도시,공학|2021|보통|쉬움|온라인 시대에 **건축과 공간**이 어떻게 달라질지 쉽게 설명합니다.|건축 교양
+오픈|안드레 애거시|스포츠·체육,심리·상담|2009|두꺼움|보통|테니스 스타가 **압박과 슬럼프**를 어떻게 이겨냈는지 솔직하게 털어놓은 자서전입니다.|스포츠 자서전
+스포츠 유전자|데이비드 엡스타인|스포츠·체육,자연과학·환경|2013|보통|보통|운동 능력은 **타고나는가, 만들어지는가**를 과학으로 따져 봅니다.|스포츠 과학
+이너 게임|티머시 골웨이|스포츠·체육,심리·상담|1974|얇음|쉬움|실력의 열쇠는 **내 안의 방해꾼을 다루는 것**이라고 알려 주는 마인드 코칭서입니다.|멘탈 코칭
+소금 설탕 지방|마이클 모스|식품·농업,의료·보건,경영·경제|2013|보통|보통|거대 식품 기업이 **중독적인 맛**을 어떻게 설계하는지 파헤칩니다.|식품 산업
+설탕과 권력|시드니 민츠|식품·농업,역사·철학|1985|보통|어려움|설탕이 **세계 경제와 노동**을 바꿔 놓은 과정을 추적한 인류학 고전입니다.|음식의 역사
+무엇을 먹을 것인가|콜린 캠벨|식품·농업,의료·보건|2005|두꺼움|보통|식단과 질병의 관계를 **대규모 연구**로 살펴봅니다.|영양 연구
+축적의 시간|서울대 공과대학|공학,경영·경제|2015|보통|보통|한국 산업이 **개념 설계 능력**을 갖추려면 무엇이 필요한지 묻습니다.|산업 공학
+스티브 잡스|월터 아이작슨|공학,IT·컴퓨터,경영·경제|2011|두꺼움|보통|기술과 인문학의 교차점에서 **제품을 만든 사람**의 삶을 따라갑니다.|혁신가 전기
+이노베이터스|월터 아이작슨|IT·컴퓨터,공학|2014|두꺼움|보통|컴퓨터와 인터넷을 만든 **협업의 역사**를 인물 중심으로 풀어 줍니다.|컴퓨터 역사
+지속 가능한 에너지, 허풍 없이|데이비드 맥케이|공학,자연과학·환경|2008|두꺼움|어려움|에너지 문제를 **숫자와 계산**으로 냉정하게 따져 보는 책입니다.|에너지 공학
+스펙터클의 사회|기 드보르|언론·미디어,역사·철학|1967|얇음|어려움|현대 사회가 **이미지 소비**로 돌아간다고 비판한 미디어 이론 고전입니다.|미디어 이론
+여론조작|노엄 촘스키|언론·미디어,법·행정|1988|두꺼움|어려움|언론이 **권력과 자본**의 영향을 받는 구조를 분석합니다.|언론 비평
+어느 광고인의 고백|데이비드 오길비|언론·미디어,경영·경제,예술·디자인|1963|보통|쉬움|전설적인 광고인이 말하는 **광고의 원칙**과 일하는 태도입니다.|광고 고전
+가르칠 수 있는 용기|파커 파머|교육,심리·상담|1998|보통|보통|좋은 교사는 기술이 아니라 **자기 자신**에서 나온다고 말합니다.|교사 에세이
+십대의 뇌|프랜시스 젠슨|교육,심리·상담,의료·보건|2015|두꺼움|보통|청소년기 **뇌의 발달**을 알면 공부와 감정이 달리 보입니다.|뇌과학 교양
+아이들은 왜 실패하는가|존 홀트|교육,심리·상담|1964|보통|쉬움|아이들이 **두려움** 때문에 배움을 놓치는 모습을 교실에서 관찰한 책입니다.|교육 고전
+나 홀로 볼링|로버트 퍼트넘|사회·복지,역사·철학|2000|두꺼움|어려움|미국 사회에서 **공동체와 신뢰**가 약해지는 과정을 분석합니다.|사회자본
+쫓겨난 사람들|매튜 데스몬드|사회·복지,법·행정|2016|두꺼움|보통|**강제 퇴거**가 가난한 가족의 삶을 어떻게 무너뜨리는지 현장에서 기록했습니다.|빈곤 연구
+노동의 배신|바버라 에런라이크|사회·복지,경영·경제|2001|보통|쉬움|저임금 일자리를 직접 겪어 **일하는 가난**의 현실을 보여 줍니다.|르포
+스티그마|어빙 고프먼|사회·복지,심리·상담|1963|얇음|어려움|사회가 사람에게 붙이는 **낙인**이 어떻게 작동하는지 분석합니다.|사회학 고전
+난장이가 쏘아올린 작은 공|조세희|문학·창작,사회·복지|1978|보통|보통|산업화 시기 **도시 빈민**의 삶을 연작 소설로 담았습니다.|한국 현대 소설
+광장|최인훈|문학·창작,역사·철학|1960|보통|보통|분단 현실 속에서 **이념과 삶의 선택**을 묻는 소설입니다.|한국 현대 소설
+무진기행|김승옥|문학·창작|1964|얇음|보통|안개 낀 도시에서 **현실과 이상의 간극**을 느끼는 인물을 그린 단편입니다.|단편 소설
+소나기|황순원|문학·창작|1953|얇음|쉬움|소년과 소녀의 **짧고 맑은 만남**을 그린 서정적인 단편입니다.|짧은 고전
+호밀밭의 파수꾼|J.D. 샐린저|문학·창작,심리·상담|1951|보통|보통|세상이 가짜처럼 느껴지는 **십대의 방황**을 생생하게 그립니다.|성장소설
+위대한 개츠비|F. 스콧 피츠제럴드|문학·창작|1925|보통|보통|화려한 파티 뒤에 숨은 **꿈과 허무**를 그린 미국 문학의 대표작입니다.|고전 소설
+훔쳐라 아티스트처럼|오스틴 클레온|예술·디자인,문학·창작|2012|얇음|쉬움|좋은 창작은 **잘 따라 하고 내 것으로 바꾸는 데서** 시작된다고 알려 줍니다.|창작 가이드
+만화의 이해|스콧 맥클라우드|예술·디자인,언론·미디어|1993|보통|보통|만화로 만화를 설명하며 **칸과 이미지가 이야기하는 법**을 보여 줍니다.|만화 이론
+봉인된 시간|안드레이 타르콥스키|예술·디자인|1986|보통|어려움|영화감독이 **시간을 조각하는 예술**로서의 영화를 설명합니다.|영화 이론
+범죄와 형벌|체사레 베카리아|법·행정,역사·철학|1764|얇음|어려움|형벌은 **법에 따라 공정하고 적정하게** 내려져야 한다고 주장한 근대 형법의 출발점입니다.|형법 고전
+죄와 벌|표도르 도스토옙스키|문학·창작,법·행정,심리·상담|1866|두꺼움|어려움|범죄를 저지른 청년의 **죄책감과 양심**을 깊이 파고드는 소설입니다.|고전 소설
+맨먼스 미신|프레드 브룩스|IT·컴퓨터,경영·경제|1975|보통|보통|사람을 더 넣는다고 **개발이 빨라지지는 않는다**는 소프트웨어 공학의 고전입니다.|소프트웨어 공학
+훅|니르 이얄|IT·컴퓨터,심리·상담,경영·경제|2014|보통|쉬움|사람들이 **습관처럼 쓰는 서비스**는 어떻게 만들어지는지 설명합니다.|서비스 기획
+인포메이션|제임스 글릭|IT·컴퓨터,자연과학·환경|2011|두꺼움|보통|**정보**라는 개념이 과학과 기술을 바꿔 온 역사를 들려줍니다.|정보 이론
+체크! 체크리스트|아툴 가완디|의료·보건,공학|2009|보통|쉬움|수술실과 비행기에서 **실수를 막는 체크리스트**의 힘을 보여 줍니다.|의료 현장
+스티프|메리 로치|의료·보건,자연과학·환경|2003|보통|쉬움|시신이 의학과 과학에 쓰이는 방식을 **유머러스하게** 취재한 책입니다.|과학 교양
+몸은 기억한다|베셀 반 데어 콜크|심리·상담,의료·보건|2014|두꺼움|보통|트라우마가 **몸과 마음**에 남기는 흔적과 회복의 길을 다룹니다.|트라우마 심리
+콰이어트|수전 케인|심리·상담,교육|2012|두꺼움|쉬움|말수가 적은 사람의 **내향성**이 가진 힘을 재조명합니다.|성격 심리
+상식 밖의 경제학|댄 애리얼리|심리·상담,경영·경제|2008|보통|쉬움|사람들은 합리적이기보다 **예측 가능하게 비합리적**임을 실험으로 보여 줍니다.|행동경제학
+예루살렘의 아이히만|한나 아렌트|역사·철학,법·행정|1963|보통|어려움|평범한 사람이 **악에 가담하는 방식**을 재판 기록으로 살핀 정치철학서입니다.|정치철학
+지리의 힘|팀 마샬|역사·철학,법·행정|2015|보통|쉬움|산과 강, 바다가 **국제 정치**를 어떻게 움직이는지 지도로 풀어 줍니다.|국제 정치
+서양철학사|버트런드 러셀|역사·철학|1945|두꺼움|보통|고대부터 현대까지 **서양 철학의 흐름**을 한 권에 훑어 줍니다.|철학 입문
+파인만 씨 농담도 잘하시네요|리처드 파인만|자연과학·환경|1985|두꺼움|쉬움|호기심 많은 물리학자의 **유쾌한 일화**를 모은 책입니다.|과학자 에세이
+나무 수업|페터 볼레벤|자연과학·환경|2015|보통|쉬움|숲의 나무들이 서로 **소통하고 돕는 방식**을 이야기합니다.|생태 교양
+혁신기업의 딜레마|클레이튼 크리스텐슨|경영·경제|1997|보통|보통|잘나가던 기업이 **새로운 기술** 앞에서 무너지는 이유를 분석합니다.|경영 이론
+아주 작은 습관의 힘|제임스 클리어|경영·경제,심리·상담,교육|2018|보통|쉬움|작은 습관이 쌓여 **큰 변화**를 만드는 방법을 알려 줍니다.|습관 심리
+패턴 랭귀지|크리스토퍼 알렉산더|건축·도시,공학|1977|두꺼움|어려움|사람이 편안한 공간을 만드는 **253가지 설계 패턴**을 정리한 건축 이론서입니다.|건축 이론
+도시의 이미지|케빈 린치|건축·도시|1960|보통|보통|사람들이 도시를 **머릿속 지도**로 기억하는 방식을 연구한 도시설계 고전입니다.|도시 설계
+건축의 일곱 등불|존 러스킨|건축·도시,예술·디자인|1849|보통|어려움|좋은 건축이 갖춰야 할 **정직함과 아름다움**의 원칙을 밝힌 고전입니다.|건축 고전
+그림자 예찬|다니자키 준이치로|건축·도시,문학·창작|1933|얇음|보통|일본 집의 **어둠과 그늘**에서 찾는 아름다움을 노래한 에세이입니다.|건축 에세이
+사람을 위한 도시|얀 겔|건축·도시,사회·복지|2010|보통|쉬움|도시 설계의 기준을 **차가 아닌 사람**에 두자고 제안합니다.|도시 설계
+건축을 생각하다|피터 춤토르|건축·도시|2006|얇음|보통|건축가가 **분위기와 재료**로 공간을 만드는 생각을 짧은 글에 담았습니다.|건축가의 생각
+자연과 함께 하는 디자인|이언 맥하그|건축·도시,자연과학·환경|1969|두꺼움|보통|개발에 앞서 **땅과 생태를 먼저 읽는** 환경 계획의 고전입니다.|환경 계획
+무량수전 배흘림기둥에 기대서서|최순우|건축·도시,예술·디자인,역사·철학|1994|보통|쉬움|한국 건축과 유물의 **멋과 정취**를 따뜻하게 들려줍니다.|한국 미술 에세이
+1만 시간의 재발견|안데르스 에릭슨|스포츠·체육,심리·상담,교육|2016|보통|보통|뛰어난 실력은 **의도된 연습**에서 나온다는 연구를 소개합니다.|전문성 연구
+달리기와 존재하기|조지 쉬언|스포츠·체육,의료·보건|1978|보통|쉬움|의사이자 러너가 **달리기에서 찾은 삶의 의미**를 이야기합니다.|달리기 에세이
+인듀어|알렉스 허친슨|스포츠·체육,자연과학·환경|2018|보통|보통|인간의 **한계는 몸보다 뇌**에 있는지 극한 스포츠 사례로 탐구합니다.|스포츠 과학
+김연아의 7분 드라마|김연아|스포츠·체육|2010|보통|쉬움|세계 정상에 오른 선수가 **훈련과 도전의 순간**을 직접 풀어 쓴 책입니다.|선수 자서전
+패스트푸드의 제국|에릭 슐로서|식품·농업,사회·복지,경영·경제|2001|보통|보통|햄버거 한 개 뒤에 있는 **식품 산업과 노동**의 현실을 취재했습니다.|식품 산업
+동물을 먹는다는 것에 대하여|조너선 사프란 포어|식품·농업,역사·철학|2009|보통|보통|공장식 축산을 마주하며 **무엇을 먹을지** 고민하게 만드는 책입니다.|윤리적 식생활
+욕망하는 식물|마이클 폴란|식품·농업,자연과학·환경|2001|보통|보통|사과, 튤립, 감자의 시선으로 **인간과 식물이 서로 길들이는 이야기**를 합니다.|식물 이야기
+대구|마크 쿨란스키|식품·농업,역사·철학|1997|보통|쉬움|물고기 한 종이 **세계사와 식문화**를 바꿔 놓은 과정을 풀어 줍니다.|음식의 역사
+제3의 접시|댄 바버|식품·농업,자연과학·환경|2014|두꺼움|보통|요리사가 농장과 식탁을 이어 **지속 가능한 음식**을 고민합니다.|지속 가능한 농업
+원자 폭탄 만들기|리처드 로즈|공학,자연과학·환경,역사·철학|1986|두꺼움|어려움|핵물리학 발견부터 개발까지 **과학자와 기술자**의 이야기를 방대하게 다룹니다.|과학 기술사
+스컹크 웍스|벤 리치|공학|1994|보통|보통|비밀 항공기 팀이 **빠르게, 간결하게** 혁신을 만든 방식을 들려줍니다.|항공 공학
+마인드스톰|시모어 페퍼트|공학,IT·컴퓨터,교육|1980|보통|어려움|아이들이 **코딩으로 배우는** 교육의 가능성을 제시한 컴퓨터 교육 고전입니다.|컴퓨터 교육
+요람에서 요람으로|윌리엄 맥도너|공학,자연과학·환경|2002|보통|보통|쓰레기가 없는 **순환형 제품 설계**를 제안하는 친환경 디자인서입니다.|친환경 설계
+새로운 기계의 영혼|트레이시 키더|공학,IT·컴퓨터|1981|보통|보통|새 컴퓨터를 만드는 **엔지니어 팀의 열정과 압박**을 생생히 기록했습니다.|공학 논픽션
+포스트트루스|리 매킨타이어|언론·미디어,역사·철학,법·행정|2018|얇음|보통|사실보다 감정이 여론을 움직이는 **탈진실 시대**의 배경을 짚어 줍니다.|미디어 비평
+미디어는 마사지다|마셜 매클루언|언론·미디어,예술·디자인|1967|얇음|어려움|미디어는 내용보다 **형식이 사람의 감각을 바꾼다**고 설명하는 이론서입니다.|미디어 이론
+구술문화와 문자문화|월터 옹|언론·미디어,문학·창작,역사·철학|1982|보통|어려움|말에서 글로 바뀌며 **사고방식이 달라진** 과정을 탐구합니다.|미디어 인문
+상상의 공동체|베네딕트 앤더슨|언론·미디어,역사·철학,사회·복지|1983|보통|어려움|인쇄물과 신문이 **민족이라는 공동체**를 만든 과정을 분석합니다.|민족주의 연구
+구텐베르크 은하계|마셜 매클루언|언론·미디어,역사·철학|1962|두꺼움|어려움|인쇄술이 **인간의 인식과 사회**를 어떻게 바꿨는지 살핍니다.|미디어 이론
+주목하라|팀 우|언론·미디어,경영·경제,사회·복지|2016|두꺼움|보통|신문부터 SNS까지 **사람들의 주의를 사고파는** 산업의 역사를 따라갑니다.|광고·미디어 산업
+증여론|마르셀 모스|사회·복지,역사·철학|1925|보통|어려움|선물 주고받기에 담긴 **의무와 관계**로 사회의 원리를 탐구한 인류학 고전입니다.|인류학 고전
+가난한 사람이 더 합리적이다|아비지트 배너지|사회·복지,경영·경제|2011|보통|보통|실험을 통해 **빈곤 문제의 해법**을 현실에서 찾아갑니다.|개발경제학
+거대한 전환|칼 폴라니|사회·복지,경영·경제,역사·철학|1944|두꺼움|어려움|시장 경제가 **사회와 충돌**하며 전환을 낳은 과정을 분석합니다.|경제사회학
+맥도날드화 사회|조지 리처|사회·복지,경영·경제|1993|보통|보통|효율과 계산 가능성이 **일상 전체를 지배**하는 모습을 비판합니다.|사회학 교양
+제2의 성|시몬 드 보부아르|사회·복지,역사·철학|1949|두꺼움|어려움|여성은 **만들어지는 존재**라는 문제의식으로 성 평등을 깊이 논합니다.|페미니즘 고전
+아파트 공화국|발레리 줄레조|사회·복지,건축·도시|2007|보통|쉬움|프랑스 학자가 본 **한국 아파트**와 도시의 사회사입니다.|도시 사회학
+학교 없는 사회|이반 일리치|교육,사회·복지|1971|보통|어려움|제도로서의 학교가 **배움을 가로막을 수 있다**고 비판합니다.|교육 비판
+다중지능|하워드 가드너|교육,심리·상담|1983|두꺼움|어려움|지능은 하나가 아니라 **여러 가지**라는 이론을 제안합니다.|교육 심리
+배움의 발견|타라 웨스트오버|교육,사회·복지|2018|두꺼움|쉬움|학교 없이 자란 소녀가 **배움을 통해 삶을 바꾼** 실화 회고록입니다.|성장 회고록
+흡수하는 정신|마리아 몬테소리|교육,심리·상담|1949|보통|보통|어린이는 **환경을 스스로 흡수하며** 자란다는 몬테소리 교육의 핵심을 담았습니다.|교육 고전
+피버 피치|닉 혼비|스포츠·체육,문학·창작|1992|보통|쉬움|아스널을 사랑한 팬의 **축구와 인생**을 유쾌하게 쓴 에세이입니다.|스포츠 에세이
+슬램덩크|이노우에 다케히코|스포츠·체육,예술·디자인,문학·창작|1990|두꺼움|쉬움|농구부에 들어온 불량 소년이 **팀과 함께 성장하는** 이야기를 그린 스포츠 만화입니다.|스포츠 만화
+시비스킷|로라 힐렌브랜드|스포츠·체육,역사·철학|2001|보통|쉬움|작은 경주마가 대공황기 **사람들에게 희망**이 된 실화를 들려줍니다.|스포츠 논픽션
+언브로큰|로라 힐렌브랜드|스포츠·체육,역사·철학|2010|두꺼움|보통|올림픽 육상 선수가 전쟁 포로 생활을 **끝까지 견딘** 실화입니다.|스포츠 논픽션
+나는 즐라탄이다|즐라탄 이브라히모비치|스포츠·체육|2011|보통|쉬움|빈민가 소년에서 세계적인 축구 스타가 된 **자신감 넘치는 자서전**입니다.|선수 자서전
+탤런트 코드|대니얼 코일|교육,스포츠·체육,심리·상담|2009|보통|쉬움|재능은 타고나는 것이 아니라 **깊은 연습으로 자란다**는 사례를 모았습니다.|재능 연구
+블라인드 사이드|마이클 루이스|스포츠·체육,사회·복지|2006|보통|쉬움|위기의 소년이 **새 가족을 만나** 미식축구 선수로 성장하는 실화입니다.|스포츠 논픽션
+놀이하는 인간|요한 하위징아|역사·철학,스포츠·체육,사회·복지|1938|보통|어려움|문화와 경기, 예술의 뿌리에 **놀이**가 있다고 보는 인문학 고전입니다.|문화사 고전
+식품 정치|매리언 네슬|식품·농업,법·행정,의료·보건|2002|두꺼움|어려움|식품 기업과 정부가 **영양 정책**에 어떻게 영향을 주는지 파헤칩니다.|식품 정책
+요리를 욕망하다|마이클 폴란|식품·농업,자연과학·환경|2013|두꺼움|보통|불, 물, 공기, 흙으로 **요리의 의미**를 직접 겪으며 탐구합니다.|요리 인문
+포 피시|폴 그린버그|식품·농업,자연과학·환경|2010|보통|보통|연어, 농어, 대구, 참치로 보는 **바다 식량의 미래**를 다룹니다.|수산·환경
+키친 컨피덴셜|앤서니 보뎅|식품·농업,문학·창작|2000|보통|쉬움|뉴욕 주방의 **거친 현실과 요리사의 세계**를 솔직하게 털어놓습니다.|요리사 에세이
+소금 지방 산 열|사민 노스랏|식품·농업|2017|두꺼움|보통|맛의 네 가지 원리로 **요리의 기본기**를 쉽게 알려 줍니다.|요리 교양
+바나나|댄 쾨펠|식품·농업,역사·철학,경영·경제|2008|보통|쉬움|바나나 한 종이 **세계 무역과 농업**을 흔든 과정을 들려줍니다.|식량의 역사
+국가처럼 보기|제임스 스콧|역사·철학,법·행정,건축·도시|1998|두꺼움|어려움|계획과 통제를 앞세운 **국가 프로젝트**가 왜 실패하는지 분석합니다.|정치·도시
+역사 속의 도시|루이스 멈퍼드|건축·도시,역사·철학|1961|두꺼움|어려움|도시의 기원부터 현대까지 **도시가 걸어온 길**을 방대하게 다룹니다.|도시사
+행복한 도시|찰스 몽고메리|건축·도시,심리·상담|2013|보통|쉬움|사람을 행복하게 하는 **도시 설계**의 사례를 소개합니다.|도시 설계
+정신착란증의 뉴욕|렘 콜하스|건축·도시,예술·디자인|1978|두꺼움|어려움|맨해튼의 **초고층과 밀도**를 건축가의 눈으로 풀어낸 선언문입니다.|건축 이론
+라스베이거스의 교훈|로버트 벤투리|건축·도시,예술·디자인|1972|두꺼움|어려움|화려한 간판 거리에서 **건축의 의미와 상징**을 다시 묻습니다.|건축 이론
+도시의 건축|알도 로시|건축·도시|1966|보통|어려움|도시가 **기억과 형태**를 품고 이어진다고 보는 건축 이론서입니다.|도시 이론
+드림 머신|미첼 월드롭|공학,IT·컴퓨터|2001|두꺼움|보통|개인용 컴퓨터의 꿈을 꾼 **한 연구자의 삶**을 따라갑니다.|컴퓨터 역사
+블랙박스 사고|매슈 사이드|공학,의료·보건,경영·경제|2015|보통|쉬움|항공 업계와 의료계를 비교하며 **실패에서 배우는 문화**를 이야기합니다.|실패 연구
+아이디어 팩토리|존 거트너|공학,IT·컴퓨터,경영·경제|2012|두꺼움|보통|트랜지스터를 만든 **벨 연구소**의 혁신 이야기를 들려줍니다.|연구소 역사
+생각하지 않는 사람들|니콜라스 카|언론·미디어,IT·컴퓨터,심리·상담|2010|보통|보통|인터넷이 **우리의 집중력과 사고**를 어떻게 바꾸는지 짚어 봅니다.|인터넷과 뇌
+카메라 루시다|롤랑 바르트|예술·디자인,언론·미디어|1980|얇음|어려움|한 장의 사진이 **왜 마음을 찌르는지** 철학적으로 사색합니다.|사진 이론
+현대의 신화|롤랑 바르트|언론·미디어,문학·창작,사회·복지|1957|보통|어려움|광고와 대중문화 속에 **숨은 의미**를 읽어 내는 기호학 고전입니다.|기호학
+히로시마|존 허시|언론·미디어,역사·철학|1946|얇음|보통|원폭 생존자 여섯 명의 **이야기를 취재**한 르포 저널리즘의 고전입니다.|르포 저널리즘
+인 콜드 블러드|트루먼 커포티|언론·미디어,문학·창작,법·행정|1966|보통|보통|실제 살인 사건을 **소설처럼 취재해 쓴** 논픽션의 대표작입니다.|논픽션
+나는 왜 쓰는가|조지 오웰|언론·미디어,문학·창작|1946|얇음|쉬움|좋은 글이 **정치와 진실**에 대해 가져야 할 태도를 밝힌 에세이 모음입니다.|글쓰기 에세이
+새로운 것의 충격|로버트 휴즈|예술·디자인,역사·철학|1980|두꺼움|보통|인상주의부터 현대까지 **모더니즘 미술**의 흐름을 흥미롭게 설명합니다.|현대미술사
+나머지는 소음이다|알렉스 로스|예술·디자인,역사·철학|2007|두꺼움|어려움|20세기 클래식 음악을 **시대와 정치**와 함께 읽는 책입니다.|음악사
+영화 만들기|시드니 루멧|예술·디자인,언론·미디어|1995|보통|쉬움|거장 감독이 **연출과 촬영, 편집**의 현장을 솔직하게 들려줍니다.|영화 제작
+딥 워크|칼 뉴포트|교육,경영·경제,심리·상담|2016|보통|쉬움|방해 없이 **깊게 집중하는 힘**이 왜 중요한지 알려 줍니다.|집중력
+바보 만들기|존 테일러 개토|교육,사회·복지|1992|보통|보통|교사 출신 저자가 **학교 제도의 숨은 문제**를 날카롭게 비판합니다.|교육 비판
+`;
+const BOOKS=RAW.trim().split("\n").map((l,i)=>{const [t,a,f,y,s,lv,sum,ft]=l.split("|");return{id:i,t,a,f:f.split(","),y:+y,s,lv,sum,ft}});
+const STOP=new Set(["싶어","어요","있는","하는","되고","싶은","니다","습니다","해요","에서","으로"]);
+function grams(q){
+ q=q.replace(/(되고 ?싶어요|하고 ?싶어요|싶어요|싶습니다|좋아해요|관심 ?있어요|관심이 ?많아요)/g," ");
+ const set=new Set();
+ q.split(/[^가-힣a-z0-9]+/).forEach(w=>{if(w.length<2)return;for(let i=0;i<w.length-1;i++){const g=w.slice(i,i+2);if(!STOP.has(g))set.add(g)}});
+ return [...set]}
+function fieldsFor(q){return Object.keys(FIELDS).filter(k=>FIELDS[k].w.split(" ").some(w=>q.includes(w)))}
+function search(q,books){
+ q=q.trim().toLowerCase();if(!q)return books.map(b=>({b,s:0}));
+ const g=grams(q),ff=fieldsFor(q),min=g.length<=2?2:4;
+ return books.map(b=>{
+  const text=(b.t+b.a+b.sum.replace(/\*\*/g,"")+b.ft).toLowerCase();
+  let s=g.reduce((n,x)=>n+(text.includes(x)?2:0),0);
+  if(ff.some(k=>b.f.includes(k)))s+=3;
+  if(b.t.toLowerCase().includes(q)||b.a.toLowerCase().includes(q))s+=10;
+  return{b,s}}).filter(x=>x.s>=min).sort((x,y)=>y.s-x.s)}
+//</pure>
+const LIB="https://read365.edunet.net/PureScreen/SchoolSearch?schoolName=%EC%A7%80%EC%82%B0%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&provCode=J10&neisCode=J100006903";
+const PER=6;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let stars=load("stars2",[]),stats=load("stats2",{});
+const S={rcv:null,menu:false,nav:false,ask:false,askRes:null,askq:"",view:"home",fields:[],size:"전체",level:"전체",sort:"기본",q:"",page:1,cur:null};
+const app=document.getElementById("app");
+function h(tag,p,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(p||{})){if(k==="class")e.className=v;else if(k.startsWith("on"))e[k]=v;else if(v!==false&&v!=null)e.setAttribute(k,v===true?"":v)}
+ kids.flat().filter(c=>c!==false&&c!=null).forEach(c=>e.append(c instanceof Node?c:document.createTextNode(c)));return e}
+function marked(s){return s.split("**").map((x,i)=>i%2?h("mark",{},x):x)}
+function go(patch){if(patch.view==="detail"&&!("back" in patch))S.back=null;Object.assign(S,patch);render();window.scrollTo(0,0)}
+function sortList(list,q){
+ const st=b=>stats[b.id]||{v:0,s:0};
+ const a=list.slice();
+ if(S.sort==="인기순")a.sort((x,y)=>st(y.b).s-st(x.b).s||x.b.id-y.b.id);
+ else if(S.sort==="조회순")a.sort((x,y)=>st(y.b).v-st(x.b).v||x.b.id-y.b.id);
+ else if(S.sort==="연도별")a.sort((x,y)=>y.b.y-x.b.y);
+ else if(!q)a.sort((x,y)=>{const c=b=>b.f.filter(f=>S.fields.includes(f)).length;return c(y.b)-c(x.b)||x.b.id-y.b.id});
+ return a}
+function results(){
+ let r=search(S.q,BOOKS);
+ r=r.filter(({b})=>(!S.fields.length||S.fields.some(f=>b.f.includes(f)))&&(S.size==="전체"||b.s===S.size)&&(S.level==="전체"||b.lv===S.level));
+ return sortList(r,S.q.trim())}
+function searchBox(big){
+ const inp=h("input",{type:"search",value:S.q,placeholder:"책 이름이나 하고 싶은 일을 적어 보세요 (예: 사람 마음을 돕는 상담사)","aria-label":"검색"});
+ return h("form",{class:"search",onsubmit:e=>{e.preventDefault();go({view:"list",q:inp.value,page:1,fields:big?[]:S.fields})}},inp,h("button",{type:"submit"},"검색"))}
+function home(){
+ return [h("div",{class:"hero"},h("h1",{},h("span",{class:"bm","aria-hidden":"true"},h("i")),"진로 책갈피"),h("p",{},"내 진로와 이어지는 책을 찾아봐요 ✨"),searchBox(true)),
+  h("div",{class:"acts"},
+   h("button",{class:"act main",onclick:()=>{S.menu=true;render()}},h("span",{class:"ai"},"🎯"),h("div",{class:"at"},h("b",{},"진로 골라보기"),h("small",{},"내 진로와 이어지는 책"))),
+   h("button",{class:"act ask",onclick:()=>{S.ask=true;S.askRes=null;render()}},h("span",{class:"ai"},"💬"),h("div",{class:"at"},h("b",{},"물어보기"),h("small",{},"읽고 싶은 책을 말해 봐요"))),
+   h("button",{class:"act wide",onclick:()=>go({view:"list",fields:[],q:"",page:1})},h("span",{class:"ai"},"📖"),h("div",{class:"at"},h("b",{},"전체 책 보기"),h("small",{},BOOKS.length+"권을 한눈에 둘러봐요")),h("i",{},"›")),
+   h("button",{class:"act wide",onclick:()=>go({view:"saved"})},h("span",{class:"ai"},"⭐"),h("div",{class:"at"},h("b",{},"읽고 싶은 책"),h("small",{},stars.length?stars.length+"권을 저장했어요":"마음에 드는 책을 모아 봐요")),h("i",{},"›"))),
+  h("h2",{class:"hsec"},"오늘 읽기 좋은 책 📚"),
+  ...homeDuo(),
+  h("p",{class:"note",style:"text-align:center;margin-top:16px"},"진로가 아직 없어도 괜찮아요. 오른쪽 위 ☰ 버튼에서 진로 선택이나 물어보기를 고를 수 있어요."),
+  footer()]}
+function homeDuo(){
+ const day=Math.floor(Date.now()/864e5),n=BOOKS.length;
+ const today=BOOKS[(day*7)%n];
+ const sc=b=>stats[b.id]?stats[b.id].v+3*stats[b.id].s:0;
+ const hot=BOOKS.filter(b=>b.id!==today.id&&sc(b)>0).sort((x,y)=>sc(y)-sc(x)||x.id-y.id)[0];
+ const pop=hot||BOOKS[(day*7+Math.floor(n/2))%n];
+ const item=(lab,b)=>h("button",{class:"duoitem",onclick:()=>{stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].v++;save("stats2",stats);go({view:"detail",cur:b.id})}},
+  h("span",{class:"duolab"},lab),cover(b),h("b",{},b.t),h("small",{},b.a));
+ return [h("div",{class:"duo"},item("✨ 오늘의 책",today),item("🔥 인기 책",pop))]}
+const SSORT=['최근 저장순','제목순','난이도순','분량순','최신 출간순'],SZO={얇음:0,보통:1,두꺼움:2};
+S.sSort='최근 저장순';S.sField='전체';
+function savedView(){
+ const all=stars.map(id=>BOOKS[id]).filter(Boolean).reverse();
+ const present=Object.keys(FIELDS).filter(f=>all.some(b=>b.f.includes(f)));
+ if(S.sField!=='전체'&&!present.includes(S.sField))S.sField='전체';
+ let bs=S.sField==='전체'?all.slice():all.filter(b=>b.f.includes(S.sField));
+ const cmp={'제목순':(x,y)=>x.t.localeCompare(y.t,'ko'),'난이도순':(x,y)=>LV[x.lv]-LV[y.lv]||x.t.localeCompare(y.t,'ko'),'분량순':(x,y)=>SZO[x.s]-SZO[y.s]||x.t.localeCompare(y.t,'ko'),'최신 출간순':(x,y)=>y.y-x.y}[S.sSort];
+ if(cmp)bs.sort(cmp);
+ return{all,present,bs}}
+function closeSheet(){document.querySelectorAll('.shov').forEach(n=>n.remove())}
+function sendShare(title,text,heading){
+ if(navigator.share){try{navigator.share({title,text}).catch(e=>{if(!e||e.name!=='AbortError')shareSheet(title,text,heading)});return}catch{}}
+ shareSheet(title,text,heading)}
+function shareSheet(title,text,heading){
+ closeSheet();
+ const enc=encodeURIComponent(text),mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+ const ta=h('textarea',{class:'shta',readonly:true,'aria-label':'보낼 내용'});ta.value=text;
+ const manual=()=>toast('✋','글을 길게 눌러 복사해 주세요',true);
+ const doCopy=()=>{ta.focus();ta.select();try{ta.setSelectionRange(0,ta.value.length)}catch{}
+  let ok=false;try{ok=document.execCommand('copy')}catch{}
+  if(ok){toast('📋','복사했어요');return true}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(()=>toast('📋','복사했어요')).catch(manual);else manual();return false};
+ const link=(label,href)=>h('a',{class:'btn',href,target:'_blank',rel:'noopener'},label);
+ const apps=[link('문자','sms:?&body='+enc)];
+ if(mobile)apps.push(h('button',{class:'btn',onclick:()=>{doCopy();setTimeout(()=>{location.href='kakaotalk://launch'},350)}},'카카오톡'));
+ apps.push(link('라인','https://line.me/R/msg/text/?'+enc),link('텔레그램','https://t.me/share/url?url=%20&text='+enc));
+ document.body.append(h('div',{class:'shov',onclick:e=>{if(e.target===e.currentTarget)closeSheet()}},
+  h('div',{class:'shbox',role:'dialog','aria-label':'메신저로 공유'},h('b',{},heading||'메신저로 공유하기'),
+   h('p',{class:'note'},'이 화면에서는 폰 공유창을 열 수 없어요. 크롬이나 삼성 인터넷에서 파일을 직접 열면 공유창이 떠요. 지금은 아래에서 앱을 골라 보내 주세요. 카카오톡은 내용이 복사된 뒤 앱이 열리니 붙여 넣어 주세요.'),
+   h('div',{class:'shapps'},...apps),ta,
+   h('div',{class:'shrow'},h('button',{class:'btn fill',onclick:doCopy},'복사하기'),h('button',{class:'btn',onclick:closeSheet},'닫기')))))}
+function shareIcon(fn){
+ const e=h('button',{class:'shic','aria-label':'공유',onclick:fn});
+ e.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4"/></svg>';return e}
+function shareBook(b){
+ const sum=String(b.sum||'').replace(/\*\*/g,'');
+ sendShare(b.t,'📖 '+b.t+'\n'+b.a+' · '+b.y+'년 출간\n진로: '+b.f.join(', ')+'\n난이도 '+b.lv+' · 분량 '+b.s+'\n\n'+sum,'이 책 공유하기')}
+function shareSaved(){
+ const{bs}=savedView(),head='📚 내가 읽고 싶은 책 '+bs.length+'권'+(S.sField!=='전체'?' ('+S.sField+')':'');
+ sendShare(head,head+'\n\n'+bs.map((b,i)=>(i+1)+'. '+b.t+' - '+b.a+' ['+b.f.slice(0,2).join(', ')+']').join('\n'))}
+function saved(){
+ const{all,present,bs}=savedView();
+ const cards=bs.map(b=>h("button",{class:"card",onclick:()=>{stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].v++;save("stats2",stats);go({view:"detail",cur:b.id,back:"saved"})}},coverS(b),h("h3",{},b.t),h("p",{class:"note"},b.a),h("div",{class:"meta"},h("span",{class:"tag"},b.y+"년"),h("span",{class:"tag"},"분량 "+b.s),h("span",{class:"tag"},"난이도 "+b.lv),...b.f.slice(0,2).map(f=>h("span",{class:"tag"},f)))));
+ const sortRow=h("div",{class:"hscroll",role:"group","aria-label":"정렬"},h("span",{class:"note"},"정렬"),...SSORT.map(k=>h("button",{class:"chip","aria-pressed":S.sSort===k,onclick:()=>{S.sSort=k;render()}},k)));
+ const fieldRow=h("div",{class:"hscroll",role:"group","aria-label":"진로 필터"},h("span",{class:"note"},"진로"),...["전체",...present].map(k=>h("button",{class:"chip","aria-pressed":S.sField===k,onclick:()=>{S.sField=k;render()}},(FIELDS[k]?FIELDS[k].i+" ":"")+k+(k==="전체"?"":" "+all.filter(b=>b.f.includes(k)).length))));
+ return [h("div",{class:"top"},h("button",{class:"back",onclick:()=>go({view:"home"})},"← 처음으로"),h("b",{},"읽고 싶은 책"),...(all.length?[shareIcon(shareSaved)]:[])),
+  h("h2",{style:"margin-top:14px"},"⭐ 저장한 책 "+bs.length+"권"),
+  ...(all.length?[sortRow,fieldRow,h("button",{class:"btn fill shbtn",onclick:shareSaved},"이 목록 공유하기")]:[]),
+  ...(cards.length?cards:[h("div",{class:"box",style:"text-align:center"},h("p",{style:"margin:0"},"아직 저장한 책이 없어요."),h("p",{class:"note"},"책 목록에서 표지의 ☆ 버튼을 누르면 여기에 모여요."),h("button",{class:"btn fill",onclick:()=>go({view:"list",fields:[],q:"",page:1})},"책 둘러보기"))]),
+  footer()]}
+function extLinks(b){
+ const a=(href,t)=>h("a",{class:"btn",href,target:"_blank",rel:"noopener",style:"text-decoration:none"},t);
+ return [a("https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=30&srchTarget=total&kwd="+encodeURIComponent(b.t),"🏛️ 다른 도서관에서 찾기 ↗"),
+  a("https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord="+encodeURIComponent(b.t),"🔎 절판·품절 확인하기 ↗"),
+  h("p",{class:"note"},"대출 가능 여부와 절판 여부는 실시간으로 바뀌어서, 위 링크의 검색 결과에서 확인해 주세요.")]}
+function footer(){return h("footer",{},"추천 책을 우리 학교에서 빌릴 수 있는지는 ",h("a",{href:LIB,target:"_blank",rel:"noopener"},"지산고 도서관 검색 ↗"),"에서 확인해 주세요.")}
+const PK={
+ size:{label:'분량',q:'어느 정도 분량이 좋아요? 📖',hint:'읽을 시간에 맞춰 골라 봐요',vals:['얇음','보통','두꺼움'],IC:{'전체':'✨','얇음':'📄','보통':'📘','두꺼움':'📚'},sub:{'전체':'모든 분량 보기','얇음':'약 250쪽 이하','보통':'약 250~450쪽','두꺼움':'약 450쪽 이상'}},
+ level:{label:'난이도',q:'어떤 난이도가 좋아요? 🌈',hint:'지금 내 실력에 맞게 골라 봐요',vals:['쉬움','보통','어려움'],IC:{'전체':'✨','쉬움':'🌱','보통':'🌿','어려움':'🌳'},sub:{'전체':'모든 난이도 보기','쉬움':'처음 읽기 좋아요','보통':'차분히 읽어요','어려움':'도전해 봐요'}}};
+function opts(label,key){
+ return h('button',{class:'fbtn','aria-haspopup':'dialog',onclick:()=>{S.pick=key;render()}},h('span',{class:'ft'},h('small',{},label),h('b',{},PK[key].IC[S[key]]+' '+S[key])),h('span',{class:'car'},'▾'))}
+function pickPanel(){
+ const p=PK[S.pick],close=()=>{S.pick=null;render()};
+ const items=['전체',...p.vals].map(v=>h('button',{class:'popitem','aria-pressed':S[S.pick]===v?'true':'false',onclick:()=>{const k=S.pick;S.pick=null;go({[k]:v,page:1})}},h('span',{},p.IC[v]),h('b',{},v),h('small',{},p.sub[v])));
+ return h('div',{class:'ov',onclick:e=>{if(e.target===e.currentTarget)close()}},
+  h('div',{class:'pop',role:'dialog','aria-label':p.label+' 고르기'},h('div',{class:'pophead'},h('div',{},h('b',{},p.q),h('p',{},p.hint)),h('button',{'aria-label':'닫기',onclick:close},'✕')),h('div',{class:'poplist col'},items)))}
+function opts2(label,key,vals){
+ const IC={size:{'전체':'✨','얇음':'📄','보통':'📘','두꺼움':'📚'},level:{'전체':'✨','쉬움':'🌱','보통':'🌿','어려움':'🌳'}}[key];
+ return h('div',{class:'fgrp'},h('span',{class:'flab'},(key==='size'?'📏 ':'🎚️ ')+label),h('div',{class:'seg',role:'group','aria-label':label},['전체',...vals].map(v=>h('button',{class:'opt','aria-pressed':S[key]===v,onclick:()=>go({[key]:v,page:1})},IC[v]+' '+v))))}
+function optsOld(label,key,vals){
+ return h("label",{},label,h("select",{onchange:e=>go({[key]:e.target.value,page:1})},["전체",...vals].map(v=>h("option",{value:v,selected:S[key]===v},v))))}
+function list(){
+ const all=results(),pages=Math.max(1,Math.ceil(all.length/PER)),page=Math.min(S.page,pages),slice=all.slice((page-1)*PER,page*PER);
+ const q=S.q.trim(),ff=q?fieldsFor(q.toLowerCase()):[];
+ const chips=["전체",...Object.keys(FIELDS)].map(k=>h("button",{class:"chip","aria-pressed":S.field===k,onclick:()=>go({field:k,page:1})},(FIELDS[k]?FIELDS[k].i+" ":"")+k));
+ const sorts=["기본","인기순","조회순","연도별"].map(k=>h("button",{class:"chip","aria-pressed":S.sort===k,onclick:()=>go({sort:k,page:1})},k==="기본"?"추천순":k));
+ const cards=slice.map(({b})=>h("button",{class:"card",onclick:()=>{stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].v++;save("stats2",stats);go({view:"detail",cur:b.id})}},coverS(b),
+  h("h3",{},b.t),h("p",{class:"note"},b.a),
+  h("div",{class:"meta"},h("span",{class:"tag"},b.y+"년"),h("span",{class:"tag"},"분량 "+b.s),h("span",{class:"tag"},"난이도 "+b.lv),...(S.fields.length>1&&b.f.filter(f=>S.fields.includes(f)).length>1?[h("span",{class:"tag link"},"🔗 고른 진로 "+b.f.filter(f=>S.fields.includes(f)).length+"개 연결")]:[]),...b.f.map(f=>h("span",{class:"tag"+(S.fields.includes(f)?" on":"")},f))),
+  h("p",{class:"sum"},marked(b.sum))));
+ const grp=Math.floor((page-1)/5),first=grp*5+1,last=Math.min(pages,first+4);
+ const pg=[h("div",{class:"pnums"},Array.from({length:last-first+1},(_,i)=>{const n=first+i;return h("button",{"aria-current":n===page?"page":null,"aria-label":n+"쪽",onclick:()=>go({page:n})},String(n))})),
+  h("div",{class:"pnav"},h("button",{disabled:grp===0,onclick:()=>go({page:first-1})},"← 이전"),h("button",{disabled:last>=pages,onclick:()=>go({page:last+1})},"다음 →"))];
+ return [h("div",{class:"top"},h("button",{class:"back",onclick:()=>go({view:"home",q:"",fields:[]})},"← 처음으로"),h("b",{},"진로 책 찾기")),
+  searchBox(false),
+  h("div",{class:"filters"},opts("분량","size",["얇음","보통","두꺼움"]),opts("난이도","level",["쉬움","보통","어려움"])),
+  h("div",{class:"sorts"},h("span",{class:"note"},"정렬"),sorts),
+  (S.sort==="인기순"||S.sort==="조회순")&&h("p",{class:"note"},"※ 지금은 이 기기에서 ★ 저장하거나 열어 본 기록을 기준으로 해요."),
+  fieldHead(q,all.length)||h("h2",{},q?`“${q}”와 관련된 책 ${all.length}권`:`${S.fields.length?S.fields.join(", "):"전체"} 책 ${all.length}권`),
+  S.fields.length>1&&h("p",{class:"note"},"🔗 고른 진로를 가장 많이 함께 다루는 책부터 보여 줘요."),
+  ff.length>0&&h("p",{class:"note"},"입력한 내용에서 찾은 진로: "+ff.join(", ")),
+  ...(cards.length?cards:[h("p",{class:"note"},"조건에 맞는 책이 없어요. 필터를 풀거나 다른 말로 검색해 보세요.")]),
+  h("div",{class:"pager"},pg),footer()]}
+function fieldHead(q,n){
+ if(q)return null;
+ const fs=S.fields,ks=Object.keys(FIELDS);
+ if(!fs.length)return h('div',{class:'fhead'},h('div',{class:'fcount'},h('b',{},'📚 전체 책'),h('span',{class:'fnum'},n+'권')));
+ return h('div',{class:'fhead'},
+  h('div',{class:'fcount'},h('b',{},'🎯 내가 고른 진로'),h('span',{class:'fnum'},n+'권')),
+  h('div',{class:'fsel'},fs.map(f=>{const [c0,c1]=PAL[ks.indexOf(f)]||PAL[1];return h('button',{class:'fpill','aria-label':f+' 선택 해제',style:'background:'+c0+'4d;box-shadow:inset 0 0 0 2.5px '+c1,onclick:()=>go({fields:S.fields.filter(x=>x!==f),page:1})},FIELDS[f].i+' '+f,h('i',{},'✕'))})),
+  h('button',{class:'fedit',onclick:()=>{S.menu=true;render()}},'＋ 진로 바꾸기'))}
+const LV={쉬움:1,보통:2,어려움:3};
+const SZ={얇음:["📘","약 250쪽 이하",7],보통:["📘📘","약 250~450쪽",14],두꺼움:["📘📘📘","약 450쪽 이상",21]};
+const starStr=lv=>"★".repeat(LV[lv])+"☆".repeat(3-LV[lv]);
+function stat(label,val,sub,cls){return h("div",{class:"stat"},h("small",{},label),h("b",{class:cls||""},val),sub&&h("em",{},sub))}
+const PAL=[['#ff9fb4','#ff6f91'],['#7fb0ff','#5b7cf5'],['#ffd36b','#ffa94d'],['#6fd3b5','#34b38a'],['#c4a8ff','#8e6bff'],['#ffb3a0','#ff7e67'],['#8ad4ff','#4aa8f0'],['#ffe08a','#ffbf3c'],['#a6e3a1','#5fc76b'],['#ff9ed2','#e86bb0'],['#9fd8ff','#5da9e9'],['#d6b98a','#b88a55'],['#b7a6ff','#7d68e8'],['#ffb86b','#ff8a3d'],['#9be3c7','#45b98f'],['#a0b4ff','#6a82f0']];
+const FB={'의료·보건':['생명과 건강을 대하는 마음가짐을 배워요','의사·간호사·보건 분야가 꿈인 친구'],'IT·컴퓨터':['기술이 세상을 바꾸는 원리를 이해해요','개발자·AI 분야가 궁금한 친구'],'공학':['문제를 설계로 푸는 사고력을 길러요','엔지니어·발명가를 꿈꾸는 친구'],'자연과학·환경':['세상을 과학적으로 바라보는 힘이 생겨요','연구원·과학자가 되고 싶은 친구'],'교육':['배움과 가르침의 의미를 깊이 생각해요','교사·교육 분야를 꿈꾸는 친구'],'심리·상담':['사람의 마음을 이해하는 눈이 생겨요','상담사·심리 분야가 궁금한 친구'],'법·행정':['공정과 규칙을 따져 보는 힘을 길러요','법조인·공무원을 꿈꾸는 친구'],'경영·경제':['돈과 시장, 선택의 원리를 알게 돼요','창업·경영·금융에 관심 있는 친구'],'언론·미디어':['정보를 비판적으로 읽는 눈이 생겨요','기자·PD·미디어 분야가 궁금한 친구'],'예술·디자인':['보는 눈과 표현력이 넓어져요','디자이너·예술가를 꿈꾸는 친구'],'사회·복지':['사회 문제를 따뜻하게 바라보게 돼요','사회복지사·사회학에 관심 있는 친구'],'역사·철학':['깊이 생각하고 질문하는 힘이 생겨요','인문학이 좋은 친구'],'문학·창작':['글과 상상력, 공감 능력이 자라요','작가·창작을 꿈꾸는 친구'],'스포츠·체육':['몸과 마음을 단련하는 법을 배워요','선수·트레이너 등 체육 진로를 생각하는 친구'],'식품·농업':['먹거리와 삶의 연결을 알게 돼요','요리·영양·농업 분야가 궁금한 친구'],'건축·도시':['공간이 삶에 미치는 영향을 이해해요','건축가·도시계획에 관심 있는 친구']};
+const LT={쉬움:'어렵지 않아서 처음 읽기 좋아요',보통:'차분히 읽으면 충분히 이해돼요',어려움:'깊이 있는 책이라 도전해 볼 만해요'};
+function toast(ic,txt,off){document.querySelectorAll('.spop').forEach(n=>n.remove());
+ const el=h('div',{class:'spop'+(off?' off':''),role:'status'},h('i',{},ic),h('b',{},txt));
+ document.body.append(el);setTimeout(()=>el.remove(),1450)}
+function starPop(x,y,on){toast(on?'★':'☆',on?'저장됨':'저장 취소',!on)}
+function toggleStar(b,el){
+ const on=stars.includes(b.id),r=el.getBoundingClientRect();
+ if(on)stars=stars.filter(x=>x!==b.id);else{stars=[...stars,b.id];stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].s++;save('stats2',stats)}
+ save('stars2',stars);starPop(r.left+r.width/2,r.top+r.height/2,!on);render()}
+function starBtn(b){
+ const on=stars.includes(b.id);
+ const e=h('span',{class:'sb'+(on?' on':''),role:'button',tabindex:'0','aria-pressed':on?'true':'false','aria-label':on?'읽고 싶은 책에서 빼기':'읽고 싶은 책에 저장'},on?'★':'☆');
+ const fire=ev=>{ev.preventDefault();ev.stopPropagation();toggleStar(b,e)};
+ e.onclick=fire;e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' ')fire(ev)};return e}
+function coverS(b){const c=cover(b);c.querySelector('svg').setAttribute('aria-hidden','true');c.removeAttribute('aria-hidden');c.append(starBtn(b));return c}
+function cover(b){
+ const k=Object.keys(FIELDS).indexOf(b.f[0]),[c1,c2]=PAL[k<0?1:k],r=n=>((b.id*9301+n*49297)%233280)/233280,g='g'+b.id;
+ const d=h('div',{class:'cov','aria-hidden':'true'});
+ d.innerHTML=`<svg viewBox='0 0 120 160' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='${g}' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${c1}'/><stop offset='1' stop-color='${c2}'/></linearGradient></defs><rect width='120' height='160' rx='16' fill='url(#${g})'/><circle cx='${20+r(1)*80}' cy='${14+r(2)*30}' r='${18+r(3)*22}' fill='#fff' opacity='.18'/><circle cx='${20+r(4)*80}' cy='${120+r(5)*30}' r='${20+r(6)*24}' fill='#fff' opacity='.16'/><path d='M0 16a16 16 0 0 1 16-16h-4v160h4a16 16 0 0 1-16-16z' fill='#000' opacity='.1'/><circle cx='62' cy='70' r='34' fill='#fff' opacity='.9'/><text x='62' y='84' font-size='38' text-anchor='middle'>${FIELDS[b.f[0]].i}</text><rect x='26' y='120' width='70' height='7' rx='3.5' fill='#fff' opacity='.85'/><rect x='38' y='134' width='46' height='7' rx='3.5' fill='#fff' opacity='.6'/><path d='M94 0h14v30l-7-6-7 6z' fill='#fff' opacity='.9'/></svg>`;
+ return d}
+function lis(a){return h('ul',{class:'gain'},a.map(([i,t])=>h('li',{},h('span',{class:'gi'},i),h('span',{},t))))}
+function detail(){
+ const b=BOOKS[S.cur],on=stars.includes(b.id),f0=b.f[0],f1=b.f[1];
+ const similar=BOOKS.filter(x=>x.id!==b.id&&x.f.some(f=>b.f.includes(f))).slice(0,3);
+ const hl=t=>{const w=t.split(' ');return w.length<3?[h('mark',{},t)]:[w[0]+' ',h('mark',{},w.slice(1,-1).join(' ')),' '+w[w.length-1]]};
+  const gain=[[FIELDS[f0].i,hl(FB[f0][0])],f1?[FIELDS[f1].i,hl(FB[f1][0])]:['🔑',['핵심 키워드: ',h('mark',{},b.ft)]],['⏱️',[LT[b.lv]+' (',h('mark',{},'약 '+SZ[b.s][2]+'일이면 완독'),')']]];
+ const who=b.f.slice(0,2).map(f=>[FIELDS[f].i,[h('mark',{},FB[f][1]),'에게 추천해요']]);
+ const tile=(href,ic,t)=>h('a',{class:'tile',href,target:'_blank',rel:'noopener'},h('span',{},ic),h('b',{},t));
+ const star=h('button',{class:'tile'+(on?' on':''),onclick:()=>{if(on)stars=stars.filter(x=>x!==b.id);else{stars=[...stars,b.id];stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].s++;save('stats2',stats)}save('stars2',stars);render()}},h('span',{},on?'★':'☆'),h('b',{},on?'저장됨':'읽고 싶어요'));
+ return [h('div',{class:'top'},h('button',{class:'back',onclick:()=>go({view:S.back==='saved'?'saved':'list'})},S.back==='saved'?'← 읽고 싶은 책':'← 목록으로'),shareIcon(()=>shareBook(b))),
+  h('div',{class:'dhero'},coverS(b),h('div',{},h('h1',{},b.t),h('p',{class:'note'},b.a+' · '+b.y+'년 출간'))),
+   h('div',{class:'statgrid'},
+    h('div',{class:'stat'},h('small',{},'난이도'),h('b',{class:'stars'},starStr(b.lv)),h('em',{},String(b.lv))),
+    h('div',{class:'stat'},h('small',{},'분량'),h('b',{},String(b.s)),h('em',{},SZ[b.s][1])),
+    h('div',{class:'stat'},h('small',{},'완독'),h('b',{},'약 '+SZ[b.s][2]+'일'),h('em',{},'걸려요'))),
+  h('div',{class:'box'},h('h3',{},'📝 한 줄 요약'),h('p',{style:'margin:0'},marked(b.sum))),
+  h('div',{class:'box'},h('h3',{},'🌟 이 책을 읽으면 좋은 점'),lis(gain)),
+  h('div',{class:'box'},h('h3',{},'👋 이런 친구에게 추천'),lis(who)),
+  h('div',{class:'box'},h('h3',{},'🎯 이런 진로에 도움이 돼요'),h('div',{class:'meta'},b.f.map(f=>h('button',{class:'chip',onclick:()=>go({view:'list',fields:[f],q:'',page:1})},FIELDS[f].i+' '+f)))),
+  h('button',{class:'decide',onclick:()=>decide(b)},'✨ 결정하기!'),
+  h('div',{class:'tiles'},star,tile(LIB,'📚','지산고 도서관'),tile('https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=30&srchTarget=total&kwd='+encodeURIComponent(b.t),'🏛️','다른 도서관'),tile('https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord='+encodeURIComponent(b.t),'🔎','절판 확인')),
+  h('p',{class:'note',style:'text-align:center'},'도서관 검색 페이지에서 책 제목을 직접 입력해 주세요. 분량과 난이도는 대략적인 기준이에요.'),
+  similar.length>0&&h('section',{class:'simil'},h('h2',{},'📚 비슷한 책'),h('div',{class:'hrow'},...similar.map(x=>h('button',{class:'mini',onclick:()=>{stats[x.id]=stats[x.id]||{v:0,s:0};stats[x.id].v++;save('stats2',stats);go({cur:x.id})}},coverS(x),h('b',{},x.t),h('small',{},x.a))))),
+  footer()]}
+function detailOld(){
+ const b=BOOKS[S.cur],on=stars.includes(b.id);
+ const similar=BOOKS.filter(x=>x.id!==b.id&&x.f.some(f=>b.f.includes(f))).slice(0,3);
+ const star=h("button",{class:"btn "+(on?"fill":""),onclick:()=>{
+  if(on)stars=stars.filter(x=>x!==b.id);else{stars=[...stars,b.id];stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].s++;save("stats2",stats)}
+  save("stars2",stars);render()}},on?"★ 읽고 싶은 책에 저장됨":"☆ 읽고 싶어요");
+ return [h("div",{class:"top"},h("button",{class:"back",onclick:()=>go({view:"list"})},"← 목록으로")),
+  h("h1",{style:"margin:6px 0 0;font-size:32px;font-weight:400"},b.t),h("p",{class:"note"},b.a+" · "+b.y+"년 출간"),
+  h("div",{class:"statgrid"},stat("난이도",starStr(b.lv),b.lv,"stars"),stat("분량",SZ[b.s][0],b.s+" · "+SZ[b.s][1]),stat("진로",String(b.f.length)+"개",b.f[0]+(b.f.length>1?" 외":""))),
+  h("div",{class:"box"},h("h3",{},"📝 짧은 설명"),h("p",{style:"margin:0"},marked(b.sum))),
+  h("div",{class:"box"},h("h3",{},"✨ 이 책의 특징"),h("p",{style:"margin:0"},b.ft)),
+  h("div",{class:"box"},h("h3",{},"🎯 이런 진로에 도움이 돼요"),h("div",{class:"meta"},b.f.map(f=>h("button",{class:"chip",onclick:()=>go({view:"list",field:f,q:"",page:1})},FIELDS[f].i+" "+f)))),
+  h("button",{class:"decide",onclick:()=>decide(b)},"✨ 결정하기!"),
+  h("div",{class:"row",style:"justify-content:center"},star,h("a",{class:"btn",href:LIB,target:"_blank",rel:"noopener",style:"text-decoration:none"},"지산고 도서관에서 찾기 ↗"),...extLinks(b)),
+  h("p",{class:"note",style:"text-align:center"},"도서관 검색 페이지에서 책 제목을 직접 입력해 주세요. 분량과 난이도는 대략적인 기준이에요."),
+  similar.length>0&&h("h2",{},"비슷한 책"),
+  ...similar.map(x=>h("button",{class:"card",onclick:()=>{stats[x.id]=stats[x.id]||{v:0,s:0};stats[x.id].v++;save("stats2",stats);go({cur:x.id})}},h("h3",{},x.t),h("p",{class:"note"},x.a))),
+  footer()]}
+function decide(b){
+ const no=load("rcnt",0)+1;save("rcnt",no);
+ stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].s++;save("stats2",stats);
+ S.menu=false;S.rcv={id:b.id,no,at:Date.now()};render();
+ setTimeout(()=>{try{if(S.rcv&&S.rcv.no===no&&navigator.vibrate)navigator.vibrate(40)}catch{}},2800)}
+function rcRows(b,no,at){
+ const d=new Date(at),p2=n=>String(n).padStart(2,"0"),fmt=x=>`${x.getFullYear()}.${p2(x.getMonth()+1)}.${p2(x.getDate())}`;
+ const goal=new Date(at+SZ[b.s][2]*864e5);
+ return [["title","📚 진로 책갈피"],["sub","독서 영수증 · READING RECEIPT"],["dash"],
+  ["kv","번호","No."+String(no).padStart(4,"0")],["kv","발행",fmt(d)+" "+p2(d.getHours())+":"+p2(d.getMinutes())],["dash"],
+  ["kv","도서명",b.t],["kv","저자",b.a],["kv","진로",b.f.join(", ")],["kv","난이도",starStr(b.lv)+" "+b.lv],["kv","분량",b.s+" ("+SZ[b.s][1]+")"],["kv","출간",b.y+"년"],["dash"],
+  ["text",b.sum.replace(/\*\*/g,"")],["dash"],
+  ["kv","완독 목표",fmt(goal)+"까지"],["kv","합계","1권"],["dash"],
+  ["stamp"],["center","오늘도 한 권, 꿈에 한 걸음 🌱"],["center","결정을 축하해요!"],["bar",b.id*7+no]]}
+function barW(seed){const a=[];let x=seed*9301+49297;for(let i=0;i<38;i++){x=(x*9301+49297)%233280;a.push(1+Math.floor(x/233280*4))}return a}
+function rcText(rows){return rows.map(r=>r[0]==="dash"?"--------------------------":r[0]==="kv"?r[1]+": "+r[2]:r[0]==="bar"?"":r[0]==="stamp"?"** 결정 완료! **":r[1]).join("\n")}
+function rcPng(rows,name,msg){
+ const W=420,pad=30,F="'Gowun Dodum',sans-serif",J="'Jua',sans-serif",BL="#2563eb",INK="#1b2a4a",SUB="#6479a0";
+ const wrap=(x,t,w)=>{const out=[];let cur="";for(const ch of t){if(x.measureText(cur+ch).width>w&&cur){out.push(cur);cur=ch}else cur+=ch}out.push(cur);return out};
+ const lay=(x,draw)=>{let y=58;
+  for(const r of rows){const k=r[0];x.textAlign="left";x.setLineDash([]);x.fillStyle=INK;
+   if(k==="title"){x.font="32px "+J;x.fillStyle=BL;if(draw){x.textAlign="center";x.fillText(r[1],W/2,y)}y+=36}
+   else if(k==="sub"){x.font="14px "+F;x.fillStyle=SUB;if(draw){x.textAlign="center";x.fillText(r[1],W/2,y)}y+=26}
+   else if(k==="dash"){if(draw){x.setLineDash([2,6]);x.lineCap="round";x.strokeStyle="#bfd6fb";x.lineWidth=3;x.beginPath();x.moveTo(pad,y-4);x.lineTo(W-pad,y-4);x.stroke()}y+=26}
+   else if(k==="kv"){x.font="18px "+J;const ls=wrap(x,r[2],W-pad*2-86);if(draw){x.font="15px "+F;x.fillStyle=SUB;x.fillText(r[1],pad,y);x.fillStyle=INK;x.font="18px "+J;ls.forEach((l,i)=>x.fillText(l,pad+86,y+i*25))}y+=25*ls.length+5}
+   else if(k==="text"){x.font="16px "+F;const ls=wrap(x,r[1],W-pad*2);if(draw)ls.forEach((l,i)=>x.fillText(l,pad,y+i*26));y+=26*ls.length+4}
+   else if(k==="stamp"){if(draw){x.save();x.translate(W/2,y+68);x.rotate(-9*Math.PI/180);x.fillStyle="#eaf3ff";x.strokeStyle=BL;x.lineWidth=3;x.beginPath();x.arc(0,0,64,0,7);x.fill();x.stroke();x.beginPath();x.arc(0,0,56,0,7);x.stroke();x.fillStyle=BL;x.textAlign="center";x.font="36px "+J;x.fillText("결정",0,-4);x.fillText("완료!",0,34);x.restore()}y+=146}
+   else if(k==="center"){x.font="18px "+J;x.fillStyle=BL;if(draw){x.textAlign="center";x.fillText(r[1],W/2,y)}y+=30}
+   else if(k==="bar"){if(draw){x.fillStyle="#1e3a8a";const ws=barW(r[1]);let bx=(W-ws.reduce((a,w)=>a+w+2,0))/2;ws.forEach(w=>{x.fillRect(bx,y-6,w,50);bx+=w+2})}y+=66}}
+  return y+22};
+ const c=document.createElement("canvas"),x=c.getContext("2d");
+ const H=Math.ceil(lay(x,false));c.width=W*2;c.height=(H+18)*2;x.scale(2,2);
+ x.fillStyle="#fffdf7";x.beginPath();x.moveTo(32,0);x.lineTo(W-32,0);x.quadraticCurveTo(W,0,W,32);x.lineTo(W,H);
+ const n=26,st=W/n;for(let i=0;i<n;i++)x.quadraticCurveTo(W-i*st-st/2,H+18,W-(i+1)*st,H);
+ x.lineTo(0,32);x.quadraticCurveTo(0,0,32,0);x.closePath();x.fill();
+ lay(x,true);
+ c.toBlob(bl=>{if(!bl){msg.textContent="이미지를 만들지 못했어요. 화면을 캡처해 주세요.";return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download=name+".png";a.click();
+  msg.textContent="저장이 안 되면 화면을 캡처해서 저장해 주세요 📸"})}
+function copyText(t){
+ const legacy=()=>new Promise((ok,no)=>{try{const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px";document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,a.value.length);const r=document.execCommand("copy");a.remove();r?ok():no()}catch(e){no(e)}});
+ if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(legacy);
+ return legacy()}
+function receipt(){
+ const b=BOOKS[S.rcv.id],rows=rcRows(b,S.rcv.no,S.rcv.at),close=()=>{S.rcv=null;render()};
+ const msg=h("p",{class:"rmsg"},"");
+ const body=rows.map(r=>r[0]==="title"?h("div",{class:"rt"},r[1]):r[0]==="sub"?h("div",{class:"rs"},r[1]):r[0]==="dash"?h("hr"):
+  r[0]==="kv"?h("div",{class:"kv"},h("span",{},r[1]),h("b",{},r[2])):r[0]==="text"?h("p",{},r[1]):r[0]==="center"?h("p",{class:"rc"},r[1]):r[0]==="stamp"?h("div",{class:"stamp"},h("span",{},"결정"),h("span",{},"완료!")):
+  h("div",{class:"bars"},barW(r[1]).map(w=>h("i",{style:"width:"+w+"px"}))));
+ const el=h("div",{class:"rcv",role:"dialog","aria-label":"독서 영수증",onclick:e=>{if(e.target===e.currentTarget)close()}},
+  h("div",{class:"rhead"},"🧾 영수증이 나왔어요!"),
+  h("div",{class:"sheet"},h("div",{class:"slot"}),h("div",{class:"feed"},h("div",{class:"paper"},body))),
+  h("div",{class:"acts"},
+   h("button",{class:"btn",onclick:()=>{const t=b.t+" - "+b.a;copyText(t).then(()=>{msg.textContent="복사했어요 📋"},()=>{msg.textContent="복사가 안 돼요. 화면을 캡처해 주세요."})}},"📋 글로 복사"),
+   h("button",{class:"btn",onclick:()=>{try{Promise.all([document.fonts.load("18px 'Jua'"),document.fonts.load("16px 'Gowun Dodum'")]).catch(()=>{}).then(()=>rcPng(rows,"영수증_"+b.t,msg))}catch{msg.textContent="이미지 저장이 안 돼요. 화면을 캡처해 주세요."}}},"🖼 이미지 저장"),
+   h("button",{class:"btn fill",onclick:close},"닫기")),msg);
+ const fit=()=>{const sh=el.querySelector(".sheet");if(!sh||!el.isConnected)return;const cs=getComputedStyle(el),pad=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom),gap=parseFloat(cs.rowGap)||0,others=[...el.children].filter(c=>c!==sh).reduce((a,c)=>a+c.offsetHeight,0),avail=el.clientHeight-pad-others-gap*(el.children.length-1)-30,W=Math.min(370,el.clientWidth-32);let z=1;for(let k=0;k<5;k++){sh.style.zoom=z;sh.style.width=(W/z)+"px";const hh=sh.getBoundingClientRect().height;if(Math.abs(hh-avail)<2&&z<1)break;z=Math.min(1,Math.max(.7,z*avail/hh))}};
+ requestAnimationFrame(fit);setTimeout(fit,350);
+ return el}
+function menuBtn(){return h("button",{class:"hamb","aria-label":"메뉴 열기: 진로 선택, 물어보기","aria-haspopup":"dialog",onclick:()=>{S.nav=true;render()}},h("i"),h("i"),h("i"))}
+function menuPanel(){
+ const close=()=>{S.menu=false;render()};
+ const cnt=()=>BOOKS.filter(b=>!S.fields.length||S.fields.some(f=>b.f.includes(f))).length;
+ const sel=k=>k==='전체'?!S.fields.length:S.fields.includes(k);
+ const btns={},hint=h('p',{},''),goBtn=h('button',{class:'popgo'},'');
+ const sync=()=>{for(const k in btns)btns[k].setAttribute('aria-pressed',sel(k)?'true':'false');goBtn.textContent='📚 '+cnt()+'권 보기';hint.textContent=S.fields.length?S.fields.length+'개 분야를 골랐어요':'여러 분야를 함께 골라도 좋아요'};
+ const toggle=k=>{S.fields=k==='전체'?[]:S.fields.includes(k)?S.fields.filter(x=>x!==k):[...S.fields,k];sync()};
+ const items=['전체',...Object.keys(FIELDS)].map(k=>btns[k]=h('button',{class:'popitem',onclick:()=>toggle(k)},h('span',{},FIELDS[k]?FIELDS[k].i:'📚'),h('b',{},k),h('small',{},(k==='전체'?BOOKS.length:BOOKS.filter(x=>x.f.includes(k)).length)+'권')));
+ goBtn.onclick=()=>{S.menu=false;go({view:'list',q:'',page:1})};
+ sync();
+ return h('div',{class:'ov',onclick:e=>{if(e.target===e.currentTarget)close()}},h('div',{class:'pop pf',role:'dialog','aria-label':'진로 분야 고르기'},
+  h('div',{class:'pophead'},h('div',{},h('b',{},'어떤 꿈을 꾸고 있나요? 🌈'),hint),h('button',{'aria-label':'닫기',onclick:close},'✕')),
+  h('div',{class:'poplist'},items),
+  h('div',{class:'popbar'},h('button',{class:'popreset',onclick:()=>{S.fields=[];sync()}},'↺ 초기화'),goBtn)))}
+function menuPanelOld(){
+ const close=()=>{S.menu=false;render()};
+ const items=["전체",...Object.keys(FIELDS)].map(k=>h("button",{class:"popitem","aria-pressed":S.view==="list"&&S.field===k?"true":"false",onclick:()=>{S.menu=false;go({view:"list",field:k,q:"",page:1})}},
+  h("span",{},FIELDS[k]?FIELDS[k].i:"📚"),h("b",{},k),h("small",{},(k==="전체"?BOOKS.length:BOOKS.filter(b=>b.f.includes(k)).length)+"권")));
+ return h("div",{class:"ov",onclick:e=>{if(e.target===e.currentTarget)close()}},
+  h("div",{class:"pop",role:"dialog","aria-label":"진로 분야 고르기"},h("div",{class:"pophead"},h("div",{},h("b",{},"어떤 꿈을 꾸고 있나요? 🌈"),h("p",{},"진로를 고르면 어울리는 책을 보여 줘요")),h("button",{"aria-label":"닫기",onclick:close},"✕")),h("div",{class:"poplist"},items)))}
+function navPanel(){
+ const close=()=>{S.nav=false;render()};
+ const item=(ic,t,sub,fn)=>h('button',{class:'navitem',onclick:fn},h('span',{},ic),h('b',{},t),h('small',{},sub));
+ return h('div',{class:'ov',onclick:e=>{if(e.target===e.currentTarget)close()}},h('div',{class:'pop',role:'dialog','aria-label':'메뉴'},
+  h('div',{class:'pophead'},h('div',{},h('b',{},'무엇을 해 볼까요? 😊'),h('p',{},'진로가 아직 없어도 괜찮아요')),h('button',{'aria-label':'닫기',onclick:close},'✕')),
+  h('div',{class:'navlist'},
+   item('🎯','진로 선택','진로를 골라서 어울리는 책 보기',()=>{S.nav=false;S.menu=true;render()}),
+   item('💬','물어보기','읽고 싶은 책을 적으면 추천해 줘요',()=>{S.nav=false;S.ask=true;S.askRes=null;render()}),
+    item('⭐','읽고 싶은 책',stars.length?stars.length+'권을 저장했어요':'마음에 드는 책을 모아 봐요',()=>{S.nav=false;go({view:'saved'})}))))}
+const EXW={'문학·창작':'소설 에세이 감동 힐링 위로 이야기 글쓰기 재밌 재미 스토리 고전','심리·상담':'마음 감정 위로 힐링 불안 스트레스 인간관계 친구 성격','경영·경제':'돈 투자 부자 경제 창업 마케팅 주식 사업','자연과학·환경':'우주 과학 물리 화학 생물 환경 기후 동물 자연 수학','역사·철학':'역사 철학 인문 사색 고전 생각','스포츠·체육':'운동 축구 야구 달리기 체력 농구','식품·농업':'요리 음식 영양 농사 식물','예술·디자인':'그림 미술 음악 디자인 영화 사진','사회·복지':'사회 복지 불평등 차별 봉사 평등','교육':'교육 공부 학교 교사 선생님 학습','건축·도시':'건축 도시 공간 집','공학':'기계 로봇 발명 공학 전기 엔지니어','IT·컴퓨터':'코딩 프로그래밍 컴퓨터 인공지능 게임 기술','의료·보건':'병원 의사 건강 질병 간호','법·행정':'정의 공무원 재판 판사 변호사','언론·미디어':'뉴스 기자 미디어 방송 유튜브'};
+function askRec(q){
+ const t=q.toLowerCase(),clean=t.replace(/(추천|해줘|해 ?주세요|알려 ?줘|읽을|읽고|읽어|싶어요|싶어|싶은|좋은|재밌는|재미있는|괜찮은|책|좀)/g,' ').trim();
+ const ff=[...new Set([...fieldsFor(t),...Object.keys(EXW).filter(k=>EXW[k].split(' ').some(w=>t.includes(w)))])];
+ const ws=/얇|짧|가벼|금방/.test(t)?'얇음':/두꺼|묵직/.test(t)?'두꺼움':null;
+ const wl=/쉬운|쉽게|처음|입문|초보/.test(t)?'쉬움':/어려운|도전|심화/.test(t)?'어려움':null;
+ const bonus=b=>(ws&&b.s===ws?3:0)+(wl&&b.lv===wl?3:0);
+ const seen=new Set(),r=[];
+ const add=(b,s)=>{if(!seen.has(b.id)){seen.add(b.id);r.push({b,s})}};
+ if(clean)search(clean,BOOKS).forEach(x=>add(x.b,x.s+bonus(x.b)));
+ BOOKS.filter(b=>ff.some(k=>b.f.includes(k))).forEach(b=>add(b,6+bonus(b)));
+ r.sort((x,y)=>y.s-x.s||x.b.id-y.b.id);
+ const exact=r.length>0;
+ if(r.length<4){const used=new Set(r.map(x=>x.b.f[0]));BOOKS.map(b=>({b,s:bonus(b)+Math.random()})).sort((x,y)=>y.s-x.s).forEach(x=>{if(r.length<4&&!used.has(x.b.f[0])){used.add(x.b.f[0]);add(x.b,-100)}});BOOKS.forEach(b=>{if(r.length<4)add(b,-100)})}
+ return{r,ff,ws,wl,exact}}
+function askPanel(){
+ const close=()=>{S.ask=false;S.askRes=null;render()};
+ const shell=(head,...kids)=>h('div',{class:'ov',onclick:e=>{if(e.target===e.currentTarget)close()}},h('div',{class:'pop',role:'dialog','aria-label':'물어보기'},head,...kids));
+ const xbtn=h('button',{'aria-label':'닫기',onclick:close},'✕');
+ if(S.askRes){
+  const{q,r,ff,ws,wl,exact}=S.askRes,top=r.slice(0,4);
+  const cond=[wl&&'난이도 '+wl,ws&&'분량 '+ws].filter(Boolean);
+  const cards=top.map(({b})=>{const m=b.f.filter(f=>ff.includes(f));
+   return h('button',{class:'askcard',onclick:()=>{stats[b.id]=stats[b.id]||{v:0,s:0};stats[b.id].v++;save('stats2',stats);S.ask=false;S.askRes=null;go({view:'detail',cur:b.id})}},
+    h('b',{},b.t),h('small',{},b.a+' · '+b.y+'년 · 분량 '+b.s+' · 난이도 '+b.lv),
+    h('span',{class:'why'},m.length?'💡 '+m.join(', ')+' 분야와 이어지는 책이에요':exact?'💡 적어 준 내용과 잘 어울려요':'💡 '+b.f[0]+' 분야의 읽기 좋은 책이에요'),
+    h('p',{},marked(b.sum)))});
+  return shell(h('div',{class:'pophead'},h('div',{},h('b',{},'📚 이런 책은 어때요?'),h('p',{class:'askquote'},'“'+(q.length>40?q.slice(0,40)+'…':q)+'”'+(cond.length?' · '+cond.join(' · '):''))),xbtn),
+   exact?null:h('p',{class:'note asknote'},'딱 맞는 책은 못 찾았지만 읽기 좋은 책을 골라 봤어요. 하고 싶은 일이나 관심 주제를 적어 주면 더 잘 맞춰 줄게요!'),
+   ...cards,
+   h('div',{class:'askbar'},
+    h('button',{class:'popreset',onclick:()=>{S.askRes=null;render()}},'✏️ 다시 물어보기'),
+    h('button',{class:'popgo',onclick:()=>{S.ask=false;S.askRes=null;go({view:'list',q:exact?q:'',fields:[],page:1})}},exact?'🔎 더 많은 책 보기':'📖 전체 책 보기')))}
+ const msg=h('p',{class:'note asknote'},'');
+ const ta=h('textarea',{class:'askta',rows:'3',placeholder:'예) 사람 마음을 돕는 일이 궁금해요. 쉽고 얇은 책이면 좋아요.','aria-label':'어떤 책을 읽고 싶은지 적어 주세요'});
+ ta.value=S.askq||'';
+ const run=text=>{
+  const q=(text??ta.value).trim();
+  if(!q){msg.textContent='어떤 책이 읽고 싶은지 한 줄만 적어 주세요 ✍️';ta.focus();return}
+  S.askq=q;S.askRes=Object.assign({q},askRec(q));render()};
+ ta.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();run()}};
+ const ex=[['💗','사람 마음을 돕는 상담사가 되고 싶어요'],['🎮','게임 만드는 개발자, 쉬운 책'],['🏛️','건축이나 디자인이 궁금해요'],['📖','얇고 가벼운 에세이']];
+ setTimeout(()=>{try{ta.focus()}catch{}},80);
+ return shell(h('div',{class:'pophead'},h('div',{},h('b',{},'어떤 책을 찾고 있나요? 💬'),h('p',{},'하고 싶은 일, 관심사, 원하는 분량이나 난이도를 적어 보세요')),xbtn),
+  ta,msg,h('button',{class:'askgo',onclick:()=>run()},'✨ 책 추천받기'),
+  h('div',{class:'askdiv'},'이렇게 물어봐도 좋아요'),
+  h('div',{class:'askex'},ex.map(([i,t])=>h('button',{onclick:()=>run(t)},h('span',{},i),t))))}
+let fire=false;
+document.addEventListener("click",e=>{
+ const b=e.target.closest&&e.target.closest("button");
+ if(!b||b.disabled||fire||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(b.classList.contains("pr"))return;
+ b.classList.add("pr");
+ setTimeout(()=>{b.classList.remove("pr");fire=true;try{b.click()}finally{fire=false}},130)},true);
+const FXC=["#ffd36b","#ff8fa8","#6fd3b5","#8da2ff","#b7c9ff"];
+document.addEventListener("pointerdown",e=>{
+ const b=e.target.closest&&e.target.closest("button,.btn");
+ if(!b||b.disabled||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ for(let i=0;i<8;i++){const a=Math.PI*2*i/8+Math.random()*.5,d=30+Math.random()*28,p=document.createElement("i");p.className="fx";
+  p.style.cssText=`left:${e.clientX}px;top:${e.clientY}px;background:${FXC[i%5]};--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d}px;`+(i%2?"border-radius:3px;width:8px;height:8px":"");
+  document.body.append(p);setTimeout(()=>p.remove(),650)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(S.rcv){S.rcv=null;render()}else if(S.pick){S.pick=null;render()}else if(S.menu){S.menu=false;render()}else if(S.nav){S.nav=false;render()}else if(S.ask){S.ask=false;S.askRes=null;render()}}});
+function render(){app.dataset.view=S.view;app.replaceChildren(...(S.view==="home"?home():S.view==="list"?list():S.view==="saved"?saved():detail()).filter(c=>c!==false&&c!=null),...(S.menu||S.nav||S.ask?[]:[menuBtn()]),...(S.pick?[pickPanel()]:[]),...(S.nav?[navPanel()]:[]),...(S.menu?[menuPanel()]:[]),...(S.ask?[askPanel()]:[]),...(S.rcv?[receipt()]:[]))}
+render();
+</script>
+</body>
+</html>
